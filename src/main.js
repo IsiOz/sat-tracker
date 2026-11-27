@@ -174,7 +174,7 @@ function updateDataAge() {
 function renderLegend() {
   const counts = cats.map(() => 0); sats.forEach((s, i) => { if (alive[i]) counts[s.cat]++; });
   $('legend').innerHTML = cats.map((c, k) => `<button class="lg" data-k="${k}" aria-pressed="${catOn[k]}">
-    <span class="dot" style="--c:${COLORS[k]}"></span><span class="nm">${esc(c)}</span><span class="ct">${fmt(counts[k])}</span></button>`).join('');
+    <span class="dot k${k}"></span><span class="nm">${esc(c)}</span><span class="ct">${fmt(counts[k])}</span></button>`).join('');
   $('showall').hidden = catOn.every(Boolean);
 }
 $('legend').addEventListener('click', (e) => {
@@ -239,7 +239,7 @@ canvas.addEventListener('pointermove', (e) => {
     const i = pick(e.clientX, e.clientY, 10), tip = $('tip');
     canvas.style.cursor = i >= 0 ? 'pointer' : '';
     if (i < 0) { tip.hidden = true; return; }
-    tip.innerHTML = `<span class="dot" style="--c:${COLORS[sats[i].cat]}"></span>${esc(sats[i].name)}`;
+    tip.innerHTML = `<span class="dot k${sats[i].cat}"></span>${esc(sats[i].name)}`;
     tip.style.transform = `translate(${e.clientX + 14}px, ${e.clientY + 12}px)`; tip.hidden = false;
   });
 });
@@ -394,7 +394,7 @@ function overhead() {
   }
   up.sort((a, b) => b[1] - a[1]);
   $('ovcount').textContent = `${fmt(up.length)} satellites more than ${MIN_EL}° above your horizon`;
-  $('overhead').innerHTML = up.slice(0, 6).map(([i, el, az]) => `<li><button class="rowbtn" data-i="${i}"><span class="dot" style="--c:${COLORS[sats[i].cat]}"></span>
+  $('overhead').innerHTML = up.slice(0, 6).map(([i, el, az]) => `<li><button class="rowbtn" data-i="${i}"><span class="dot k${sats[i].cat}"></span>
     <span class="nm">${esc(sats[i].name)}</span><span class="ct">${fmt(el, 0)}° ${compass(az)}</span></button></li>`).join('');
 }
 $('overhead').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) select(+b.dataset.i, true); });
@@ -445,7 +445,7 @@ q.addEventListener('input', () => {
     else if (b.length < 8 && (num ? id.startsWith(v) : nm.includes(v))) b.push(i);
   }
   hits = a.concat(b).slice(0, 8);
-  res.innerHTML = hits.length ? hits.map((i) => `<li><button data-i="${i}"><span class="dot" style="--c:${COLORS[sats[i].cat]}"></span>
+  res.innerHTML = hits.length ? hits.map((i) => `<li><button data-i="${i}"><span class="dot k${sats[i].cat}"></span>
     <span class="nm">${esc(sats[i].name)}</span><span class="ct">${esc(noradOf(i))}</span></button></li>`).join('')
     : '<li class="none">No match in the tracked catalog</li>';
   res.hidden = false;

@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="__CSP__">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>satradar24 — live satellite tracker</title>
 <meta name="description" content="Real-time 3D tracker for every active satellite, with pass predictions for your location.">
@@ -43,6 +45,7 @@ body.sim .pulse{background:var(--acc);animation:none}
 .lg:hover,.rowbtn:hover{background:rgba(140,175,215,.08)}
 .lg[aria-pressed=false]{color:#5d6b80}
 .lg[aria-pressed=false] .dot{background:transparent;box-shadow:inset 0 0 0 1.5px var(--c)}
+.k0{--c:#ffffff}.k1{--c:#8fb4d9}.k2{--c:#e07bd6}.k3{--c:#ff9f43}.k4{--c:#ff6b6b}.k5{--c:#ffd84d}.k6{--c:#5fe0a0}.k7{--c:#4dd2ff}.k8{--c:#a3a8b4}
 .dot{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 8px var(--c);flex:none;display:inline-block}
 .ct{color:var(--mute);font-family:"Barlow Semi Condensed",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
 .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -164,7 +167,7 @@ body.sim #simoff{color:var(--acc)}
       <span id="locmsg" aria-live="polite"></span>
       <div id="locset" hidden><span id="locnow"></span><button id="locclear" class="linkbtn" hidden>Remove</button></div>
       <p id="ovcount" aria-live="polite"></p>
-      <ul id="overhead" class="ovl" style="list-style:none;margin:0;padding:0"></ul>
+      <ul id="overhead"></ul>
     </div>
     <div class="sec src">
       <p id="snap">Loading orbit data…</p>
