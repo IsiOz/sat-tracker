@@ -607,7 +607,6 @@ $('cactlist').addEventListener('click', (e) => { const b = e.target.closest('[da
 const TABS = ['layers', 'sky', 'activity'];
 function showTab(name) {
   for (const t of TABS) { $(`t-${t}`).setAttribute('aria-selected', t === name); $(`p-${t}`).hidden = t !== name; }
-  store.set('sr24-tab', name);
 }
 $('panel').querySelector('.tabs').addEventListener('click', (e) => { const b = e.target.closest('[role=tab]'); if (b) showTab(b.id.slice(2)); });
 $('panel').querySelector('.tabs').addEventListener('keydown', (e) => {
@@ -615,7 +614,7 @@ $('panel').querySelector('.tabs').addEventListener('keydown', (e) => {
   const k = TABS.indexOf(TABS.find((t) => $(`t-${t}`).getAttribute('aria-selected') === 'true'));
   const n = TABS[(k + (e.key === 'ArrowRight' ? 1 : TABS.length - 1)) % TABS.length]; showTab(n); $(`t-${n}`).focus();
 });
-showTab(TABS.includes(store.get('sr24-tab')) ? store.get('sr24-tab') : 'layers');
+showTab('layers');
 
 // ---------- deep links & sharing ----------
 function openFromHash(first) {
@@ -630,11 +629,11 @@ function shareUrl(i) { return new URL(`s/${noradOf(i)}.html`, location.href.repl
 $('share').addEventListener('click', async () => {
   if (sel < 0) return;
   const s = sats[sel], url = shareUrl(sel);
-  let text = `${s.name} live on satradar24`;
+  let text = `${s.name} live on Sat Tracker`;
   const next = passes && passes.kind === 'passes' && passes.list.find((x) => x.visible && x.rise > Date.now());
   if (obs && next) text += ` · visible over me ${dayLabel(next.rise).toLowerCase()} at ${localTime(next.rise)}`;
   try {
-    if (navigator.share) { await navigator.share({ title: `${s.name} · satradar24`, text, url }); return; }
+    if (navigator.share) { await navigator.share({ title: `${s.name} · Sat Tracker`, text, url }); return; }
   } catch (err) { if (err && err.name === 'AbortError') return; }
   try { await navigator.clipboard.writeText(`${text}\n${url}`); toast('Link copied'); } catch { toast(url); }
 });

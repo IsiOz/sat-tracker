@@ -1,25 +1,25 @@
-# satradar24
+# Sat Tracker
 
 **Every active satellite, live — plus the ones that just moved.**
 
-[![Build and deploy](https://github.com/IsiOz/satradar24/actions/workflows/deploy.yml/badge.svg)](https://github.com/IsiOz/satradar24/actions/workflows/deploy.yml)
-[![Tests](https://github.com/IsiOz/satradar24/actions/workflows/ci.yml/badge.svg)](https://github.com/IsiOz/satradar24/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/IsiOz/satradar24/actions/workflows/codeql.yml/badge.svg)](https://github.com/IsiOz/satradar24/actions/workflows/codeql.yml)
+[![Build and deploy](https://github.com/IsiOz/sat-tracker/actions/workflows/deploy.yml/badge.svg)](https://github.com/IsiOz/sat-tracker/actions/workflows/deploy.yml)
+[![Tests](https://github.com/IsiOz/sat-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/IsiOz/sat-tracker/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/IsiOz/sat-tracker/actions/workflows/codeql.yml/badge.svg)](https://github.com/IsiOz/sat-tracker/actions/workflows/codeql.yml)
 [![Validated against Skyfield](https://img.shields.io/badge/passes-validated%20against%20Skyfield-2ea44f)](docs/METHOD.md#passes)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-### ▶ [Open the live tracker](https://isioz.github.io/satradar24/)
+### ▶ [Open the live tracker](https://isioz.github.io/sat-tracker/)
 
-![satradar24 demo: globe, ISS orbit at 100x speed, a close GEO pair](docs/demo.gif)
+![Sat Tracker demo: globe, ISS orbit at 100x speed, a close GEO pair](docs/demo.gif)
 
-15,000+ satellites on a 3D globe, updated from CelesTrak every 2 hours. Like Flightradar24, but for orbit — with a security analyst's twist:
+15,000+ satellites on a 3D globe, updated from CelesTrak every 2 hours. A live radar screen for orbit, with a security analyst's twist:
 
 - **Maneuver detector** — every new element set is compared with the previous one. Orbit raises, plane changes and GEO relocations show up with an estimated delta-v.
 - **Proximity watch** — satellites of *different* owners that stay within tens of km of each other for hours. In GEO, that is where inspection satellites show up.
 - **Your sky** — what is above you right now, and the next passes of any satellite, with "visible to the eye" flags.
 - **Time machine** — pause, 1×–1000×, scrub −24 h to +72 h. "Watch" jumps straight to a pass.
-- **Shareable** — every satellite has its own link with a preview card: `isioz.github.io/satradar24/s/25544.html`
-- **Feed + dataset** — [Atom feed](https://isioz.github.io/satradar24/feed.xml) of unusual maneuvers and new close pairs; full history as NDJSON on the [`data` branch](https://github.com/IsiOz/satradar24/tree/data).
+- **Shareable** — every satellite has its own link with a preview card: `isioz.github.io/sat-tracker/s/25544.html`
+- **Feed + dataset** — [Atom feed](https://isioz.github.io/sat-tracker/feed.xml) of unusual maneuvers and new close pairs; full history as NDJSON on the [`data` branch](https://github.com/IsiOz/sat-tracker/tree/data).
 
 Keys: `/` search · `Space` pause · `L` live · `Esc` close
 

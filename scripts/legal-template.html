@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="__CSP__">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Impressum &amp; Datenschutz · Sat Tracker</title>
+<style>
+@font-face{font-family:"Barlow";font-weight:400;font-display:swap;src:url(fonts/barlow-400.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-weight:600;font-display:swap;src:url(fonts/barlow-600.woff2) format("woff2")}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:700;font-display:swap;src:url(fonts/barlow-semi-condensed-700.woff2) format("woff2")}
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#050a12;color:#e8eef6;font:17px/1.6 Barlow,system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 20px 80px}
+h1{font:700 40px/1.1 "Barlow Semi Condensed",sans-serif;margin:0 0 8px}
+h2{font:700 24px/1.2 "Barlow Semi Condensed",sans-serif;margin:40px 0 8px}
+h3{font-size:17px;font-weight:600;margin:24px 0 4px}
+p,ul{margin:0 0 12px}
+a{color:#ffd84d}
+.muted{color:#8c9bb0;font-size:15px}
+address{font-style:normal}
+</style>
+</head>
+<body>
+<main>
+<p><a href="./">← Zurück zum Sat Tracker</a></p>
+<h1>Impressum &amp; Datenschutz</h1>
+<p class="muted">English summary: Sat Tracker is a static website without cookies, tracking or accounts. Your location stays in your browser. The host (GitHub Pages) logs IP addresses. Details below, in German.</p>
+
+<h2>Impressum</h2>
+<p>Angaben gemäß § 5 DDG:</p>
+<address>{{NAME}}<br>{{ADDRESS}}</address>
+<p>E-Mail: <a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p>
+<p>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV: {{NAME}}, Anschrift wie oben.</p>
+
+<h2>Datenschutzerklärung</h2>
+
+<h3>Verantwortlicher</h3>
+<p>{{NAME}}, Anschrift und E-Mail wie im Impressum.</p>
+
+<h3>Kurz gesagt</h3>
+<ul>
+<li>Keine Cookies, kein Tracking, keine Analyse-Tools, keine Benutzerkonten.</li>
+<li>Schriften, Skripte und Daten kommen ausschließlich von dieser Website. Es werden keine Inhalte von Drittanbietern nachgeladen.</li>
+<li>Ihr Standort verlässt Ihren Browser nicht.</li>
+</ul>
+
+<h3>Hosting durch GitHub Pages</h3>
+<p>Diese Website wird von GitHub Pages ausgeliefert (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). Beim Aufruf verarbeitet GitHub technisch notwendige Daten, insbesondere Ihre IP-Adresse, Datum und Uhrzeit des Abrufs, die aufgerufene Adresse und Angaben zu Browser und Betriebssystem, um die Website auszuliefern und vor Missbrauch zu schützen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; das berechtigte Interesse liegt in der sicheren und kostenfreien Bereitstellung der Website. Dabei können Daten in die USA übermittelt werden. GitHub stützt solche Übermittlungen nach eigenen Angaben auf Standardvertragsklauseln der EU-Kommission. Details: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub General Privacy Statement</a>. Auf diese Protokolle habe ich keinen Zugriff.</p>
+
+<h3>Standort und Einstellungen im Browser</h3>
+<p>Wenn Sie „Use my location“ wählen oder Koordinaten eingeben, berechnet die Seite Überflüge ausschließlich in Ihrem Browser. Der Standort wird nicht an mich oder Dritte übertragen. Er wird im lokalen Speicher Ihres Browsers (localStorage) abgelegt, damit er beim nächsten Besuch wieder verfügbar ist; das ist für diese von Ihnen gewünschte Funktion erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Mit „Remove“ löschen Sie ihn jederzeit. Bei „Use my location“ ermittelt Ihr Browser die Position; je nach Browser nutzt er dafür einen Ortungsdienst seines Herstellers. Diese Verarbeitung liegt beim Browser-Hersteller.</p>
+
+<h3>Satellitendaten</h3>
+<p>Die Bahndaten stammen von CelesTrak und werden alle zwei Stunden von dieser Website selbst bereitgestellt. Ihr Browser ruft CelesTrak nicht direkt auf.</p>
+
+<h3>Externe Links</h3>
+<p>Links zu GitHub, CelesTrak und anderen Seiten öffnen fremde Websites. Erst beim Anklicken gelten deren Datenschutzbestimmungen.</p>
+
+<h3>Ihre Rechte</h3>
+<p>Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (Art. 21). Sie können sich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO). Da ich selbst keine personenbezogenen Daten von Besuchern speichere, richten sich Anfragen zu den Hosting-Protokollen in der Praxis an GitHub.</p>
+
+<p class="muted">Stand: {{UPDATED}}</p>
+</main>
+</body>
+</html>

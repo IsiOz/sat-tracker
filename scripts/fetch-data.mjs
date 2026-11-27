@@ -9,8 +9,8 @@ import path from 'node:path';
 
 const CACHE = '.cache/celestrak';
 const OUT = 'dist/sats.json';
-const DEPLOYED = process.env.DEPLOYED_URL || 'https://isioz.github.io/satradar24/sats.json';
-const UA = 'satradar24 (+https://github.com/IsiOz/satradar24)';
+const DEPLOYED = process.env.DEPLOYED_URL || 'https://isioz.github.io/sat-tracker/sats.json';
+const UA = 'Sat Tracker (+https://github.com/IsiOz/sat-tracker)';
 const GP = (g) => `https://celestrak.org/NORAD/elements/gp.php?GROUP=${encodeURIComponent(g)}&FORMAT=tle`;
 const DAY = 22 * 3600e3;
 const offline = process.argv.includes('--offline');

@@ -1,5 +1,5 @@
 {
-  "name": "satradar24",
+  "name": "sat-tracker",
   "version": "2.0.0",
   "private": true,
   "description": "Real-time satellite tracker on a 3D globe",
@@ -19,7 +19,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/IsiOz/satradar24"
+    "url": "https://github.com/IsiOz/sat-tracker"
   },
-  "homepage": "https://isioz.github.io/satradar24/"
+  "homepage": "https://isioz.github.io/sat-tracker/"
 }

@@ -19,8 +19,8 @@ export function csp(html) {
   return [
     "default-src 'none'",
     "script-src 'self'",
-    `style-src 'self' ${styles.join(' ')} https://fonts.googleapis.com`,
-    'font-src https://fonts.gstatic.com',
+    `style-src 'self' ${styles.join(' ')}`,
+    "font-src 'self'",
     "img-src 'self' data:",
     "connect-src 'self'",
     "manifest-src 'self'",
@@ -29,13 +29,39 @@ export function csp(html) {
     'upgrade-insecure-requests',
   ].join('; ');
 }
-const index = fs.readFileSync('dist/index.html', 'utf8');
+const SITE = (process.env.SITE_URL || 'https://isioz.github.io/sat-tracker/').replace(/\/?$/, '/');
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+// Impressum & privacy page: built only when the operator's details are configured
+// (repository variables OPERATOR_NAME, OPERATOR_ADDRESS, OPERATOR_EMAIL; address lines separated by ';').
+const op = { name: process.env.OPERATOR_NAME, address: process.env.OPERATOR_ADDRESS, email: process.env.OPERATOR_EMAIL };
+let index = fs.readFileSync('dist/index.html', 'utf8').replaceAll('__SITE__', SITE);
+if (op.name && op.address && op.email) {
+  let legal = fs.readFileSync('scripts/legal-template.html', 'utf8')
+    .replaceAll('{{NAME}}', esc(op.name))
+    .replaceAll('{{ADDRESS}}', op.address.split(';').map((l) => esc(l.trim())).join('<br>'))
+    .replaceAll('{{EMAIL}}', esc(op.email))
+    .replaceAll('{{UPDATED}}', new Date().toISOString().slice(0, 10));
+  fs.writeFileSync('dist/legal.html', legal.replace('__CSP__', csp(legal)));
+} else {
+  console.warn('::warning::OPERATOR_NAME / OPERATOR_ADDRESS / OPERATOR_EMAIL not set: no Impressum & privacy page built');
+  index = index.replace(/<!--legal-->[\s\S]*?<!--\/legal-->/, '');
+}
 fs.writeFileSync('dist/index.html', index.replace('__CSP__', csp(index)));
+
+// License texts of everything shipped to the browser
+const lic = (title, file) => `${title}\n${'='.repeat(title.length)}\n\n${fs.readFileSync(file, 'utf8').trim()}\n`;
+fs.writeFileSync('dist/THIRD_PARTY_LICENSES.txt', [
+  'Sat Tracker ships the following third-party software, fonts and data. Sat Tracker itself is MIT licensed (see LICENSE in the repository).\n',
+  lic('three.js (bundled in app.js)', 'node_modules/three/LICENSE'),
+  lic('satellite.js (bundled in app.js)', 'node_modules/satellite.js/LICENSE.md'),
+  lic('Barlow and Barlow Semi Condensed fonts (fonts/)', 'web/fonts/OFL.txt'),
+  'Earth texture (earth.jpg)\n========================\n\nDrawn from Natural Earth land and country data (public domain, https://www.naturalearthdata.com) via world-atlas (ISC license, Copyright 2013-2019 Michael Bostock).\n',
+  'Orbital data\n============\n\nOrbital elements and SATCAT data: CelesTrak (https://celestrak.org).\n',
+].join('\n'));
 
 // Share pages: one tiny static page per satellite, so links show a proper preview card.
 // Crawlers read the Open Graph tags; people are forwarded to the app at #<NORAD id>.
-const SITE = (process.env.SITE_URL || 'https://isioz.github.io/satradar24/').replace(/\/?$/, '/');
-const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 if (fs.existsSync('dist/sats.json')) {
   const { sats } = JSON.parse(fs.readFileSync('dist/sats.json', 'utf8'));
   fs.rmSync('dist/s', { recursive: true, force: true }); fs.mkdirSync('dist/s');
@@ -51,15 +77,15 @@ if (fs.existsSync('dist/sats.json')) {
     fs.writeFileSync(`dist/s/${id}.html`, `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(name)} · live position · satradar24</title>
+<title>${esc(name)} · live position · Sat Tracker</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${esc(url)}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="satradar24">
-<meta property="og:title" content="${esc(name)} · live on satradar24"><meta property="og:description" content="${esc(desc)}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Sat Tracker">
+<meta property="og:title" content="${esc(name)} · live on Sat Tracker"><meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${esc(url)}"><meta property="og:image" content="${SITE}og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta http-equiv="refresh" content="0; url=../#${id}">
-</head><body><p><a href="../#${id}">Track ${esc(name)} live on satradar24</a></p></body></html>
+</head><body><p><a href="../#${id}">Track ${esc(name)} live on Sat Tracker</a></p></body></html>
 `);
   }
   fs.writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${esc(u)}</loc></url>`).join('\n')}\n</urlset>\n`);
@@ -67,5 +93,5 @@ if (fs.existsSync('dist/sats.json')) {
   console.log(`${sats.length} share pages`);
 }
 
-await build({ entryPoints: ['src/main.js'], bundle: true, minify: true, format: 'iife', target: 'es2020', outfile: 'dist/app.js', legalComments: 'none' });
+await build({ entryPoints: ['src/main.js'], bundle: true, minify: true, format: 'iife', target: 'es2020', outfile: 'dist/app.js', legalComments: 'eof' });
 console.log('built dist/');

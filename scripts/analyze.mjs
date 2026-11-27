@@ -8,10 +8,10 @@ import path from 'node:path';
 import { detectManeuvers, findProximity } from './lib/analysis.mjs';
 
 const ARCHIVE = process.env.ARCHIVE_DIR || 'archive';
-const SITE = (process.env.SITE_URL || 'https://isioz.github.io/satradar24/').replace(/\/?$/, '/');
+const SITE = (process.env.SITE_URL || 'https://isioz.github.io/sat-tracker/').replace(/\/?$/, '/');
 const PREV = process.env.PREV_DIR; // optional local folder with the previous sats.json / proximity.json
 const DAYS = 7;
-const UA = 'satradar24 (+https://github.com/IsiOz/satradar24)';
+const UA = 'Sat Tracker (+https://github.com/IsiOz/sat-tracker)';
 
 const readJson = (p, fallback) => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return fallback; } };
 async function previous(file) {
@@ -110,14 +110,14 @@ const entries = [
 ].sort((a, b) => b.updated.localeCompare(a.updated)).slice(0, 100);
 fs.writeFileSync('dist/feed.xml', `<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-<title>satradar24: maneuvers and close pairs</title>
+<title>Sat Tracker: maneuvers and close pairs</title>
 <subtitle>Orbit changes and sustained close approaches detected from public CelesTrak element sets</subtitle>
 <id>${x(SITE)}feed.xml</id>
 <link rel="self" href="${x(SITE)}feed.xml"/>
 <link href="${x(SITE)}"/>
 <updated>${x(now.generated)}</updated>
-<author><name>satradar24</name></author>
-${entries.map((e) => `<entry><id>tag:satradar24,2026:${x(e.id)}</id><title>${x(e.title)}</title><updated>${x(e.updated)}</updated><link href="${x(e.link)}"/><summary>${x(e.summary)}</summary></entry>`).join('\n')}
+<author><name>Sat Tracker</name></author>
+${entries.map((e) => `<entry><id>tag:sat-tracker,2026:${x(e.id)}</id><title>${x(e.title)}</title><updated>${x(e.updated)}</updated><link href="${x(e.link)}"/><summary>${x(e.summary)}</summary></entry>`).join('\n')}
 </feed>
 `);
 

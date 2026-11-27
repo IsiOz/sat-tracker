@@ -5,24 +5,27 @@
 <meta http-equiv="Content-Security-Policy" content="__CSP__">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>satradar24 — live satellite tracker</title>
+<title>Sat Tracker — live satellite tracker</title>
 <meta name="description" content="Every active satellite, live on a 3D globe. Maneuvers and close approaches detected every 2 hours, passes over your location.">
-<link rel="canonical" href="https://isioz.github.io/satradar24/">
-<link rel="alternate" type="application/atom+xml" title="satradar24: maneuvers and close pairs" href="feed.xml">
+<link rel="canonical" href="__SITE__">
+<link rel="alternate" type="application/atom+xml" title="Sat Tracker: maneuvers and close pairs" href="feed.xml">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="satradar24">
-<meta property="og:title" content="satradar24 · every active satellite, live">
+<meta property="og:site_name" content="Sat Tracker">
+<meta property="og:title" content="Sat Tracker · every active satellite, live">
 <meta property="og:description" content="15,000+ satellites on a 3D globe. Maneuvers and close approaches detected every 2 hours from public data. Passes over your location.">
-<meta property="og:url" content="https://isioz.github.io/satradar24/">
-<meta property="og:image" content="https://isioz.github.io/satradar24/og.png">
+<meta property="og:url" content="__SITE__">
+<meta property="og:image" content="__SITE__og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23050a12' stroke='%238fb4d9' stroke-width='2'/%3E%3Cpath d='M16 16 16 3A13 13 0 0 1 27 9Z' fill='%23ffd84d'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:"Barlow";font-weight:400;font-display:swap;src:url(fonts/barlow-400.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-weight:500;font-display:swap;src:url(fonts/barlow-500.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-weight:600;font-display:swap;src:url(fonts/barlow-600.woff2) format("woff2")}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:500;font-display:swap;src:url(fonts/barlow-semi-condensed-500.woff2) format("woff2")}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:600;font-display:swap;src:url(fonts/barlow-semi-condensed-600.woff2) format("woff2")}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:700;font-display:swap;src:url(fonts/barlow-semi-condensed-700.woff2) format("woff2")}
 :root{color-scheme:dark;--bg:#050a12;--panel:rgba(10,18,30,.84);--line:rgba(140,175,215,.16);--ink:#e8eef6;--mute:#8c9bb0;--acc:#ffd84d}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
@@ -174,7 +177,7 @@ body.sim #simoff{color:var(--acc)}
 <section id="panel" class="panel" data-open="false">
   <div class="brand">
     <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#8fb4d9" stroke-opacity=".5"/><circle cx="16" cy="16" r="8" fill="none" stroke="#8fb4d9" stroke-opacity=".35"/><g class="sweep"><path d="M16 16 L16 2 A14 14 0 0 1 28.1 9 Z" fill="#ffd84d" fill-opacity=".35"/><path d="M16 16 L16 2" stroke="#ffd84d" stroke-width="1.6"/></g><circle cx="22" cy="10" r="1.8" fill="#fff"/><circle cx="10" cy="21" r="1.4" fill="#4dd2ff"/></svg>
-    <h1>satradar<b>24</b></h1>
+    <h1>Sat <b>Tracker</b></h1>
     <button id="layers" class="btn" aria-expanded="false" aria-controls="p-layers">Menu</button>
   </div>
   <div class="live"><span id="count" class="num">0</span><span>objects tracked</span></div>
@@ -213,11 +216,12 @@ body.sim #simoff{color:var(--acc)}
       <p id="pcount" class="muted small"></p>
       <ol id="pairlist" class="alist"></ol>
       <label class="chk"><input type="checkbox" id="marks" checked> Mark them on the globe</label>
-      <p class="muted small">Candidates detected from public element sets (accurate to about 1 km in LEO, a few km in GEO), not observations. They do not show intent. <a href="https://github.com/IsiOz/satradar24/blob/main/docs/METHOD.md" target="_blank" rel="noopener">Method</a> · <a href="feed.xml">Atom feed</a> · <a href="https://github.com/IsiOz/satradar24/tree/data" target="_blank" rel="noopener">Dataset</a></p>
+      <p class="muted small">Candidates detected from public element sets (accurate to about 1 km in LEO, a few km in GEO), not observations. They do not show intent. <a href="https://github.com/IsiOz/sat-tracker/blob/main/docs/METHOD.md" target="_blank" rel="noopener">Method</a> · <a href="feed.xml">Atom feed</a> · <a href="https://github.com/IsiOz/sat-tracker/tree/data" target="_blank" rel="noopener">Dataset</a></p>
     </div>
     <div class="sec src">
       <p id="snap">Loading orbit data…</p>
-      <p>Positions are calculated in your browser with SGP4 from public orbital elements by <a href="https://celestrak.org" target="_blank" rel="noopener">CelesTrak</a>. <a href="https://github.com/IsiOz/satradar24" target="_blank" rel="noopener">Source on GitHub</a>.</p>
+      <p>Positions are calculated in your browser with SGP4 from public orbital elements by <a href="https://celestrak.org" target="_blank" rel="noopener">CelesTrak</a>. <a href="https://github.com/IsiOz/sat-tracker" target="_blank" rel="noopener">Source on GitHub</a>.</p>
+      <p><!--legal--><a href="legal.html">Impressum &amp; privacy</a> · <!--/legal--><a href="THIRD_PARTY_LICENSES.txt">Licenses</a> · No cookies, no tracking.</p>
     </div>
   </div>
 </section>

@@ -1,6 +1,6 @@
 # Method
 
-satradar24 uses only public two-line element sets (TLEs) from CelesTrak. Nothing here is a direct observation. Every result is a candidate with known limits.
+Sat Tracker uses only public two-line element sets (TLEs) from CelesTrak. Nothing here is a direct observation. Every result is a candidate with known limits.
 
 ## Positions
 
