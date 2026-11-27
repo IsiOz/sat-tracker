@@ -23,7 +23,7 @@ const CATS = [
   ['Kuiper', ['kuiper'], /^KUIPER/],
   ['Qianfan & Guowang', ['qianfan', 'hulianwang'], /^(QIANFAN|GUOWANG|HULIANWANG|SATNET)/],
   ['Navigation', ['gnss', 'gps-ops', 'galileo', 'glo-ops', 'beidou', 'sbas', 'nnss', 'musson'], /^(NAVSTAR|GPS |BEIDOU|GSAT0|GALILEO|COSMOS 2[45]\d\d \(GLONASS)/],
-  ['Weather & Earth observation', ['weather', 'noaa', 'goes', 'resource', 'planet', 'spire', 'sarsat', 'dmc', 'argos'], /^(NOAA|GOES|METEOSAT|METOP|FENGYUN|HIMAWARI|SENTINEL|LANDSAT|FLOCK|LEMUR)/],
+  ['Weather & Earth observation', ['weather', 'goes', 'resource', 'planet', 'spire', 'sarsat', 'dmc', 'argos'], /^(NOAA|GOES|METEOSAT|METOP|FENGYUN|HIMAWARI|SENTINEL|LANDSAT|FLOCK|LEMUR)/],
   ['Communications', ['geo', 'intelsat', 'ses', 'eutelsat', 'iridium-NEXT', 'globalstar', 'orbcomm', 'other-comm', 'telesat', 'x-comm', 'tdrss', 'amateur'], /^(IRIDIUM|GLOBALSTAR|ORBCOMM|INTELSAT|SES|EUTELSAT|TDRS)/],
   ['Science & other', [], null],
 ];
