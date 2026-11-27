@@ -98,14 +98,23 @@ const line = (n, opacity) => {
 const ringMat = ringShader(26), obsMat = ringShader(18);
 obsMat.uniforms.col.value.set(...hex3('#ffd84d'));
 const ring = marker(ringMat, scene), obsMark = marker(obsMat, earth);
-const orbit = line(257, 0.85), nadir = line(2, 0.35), sight = line(2, 0.7);
+const partnerMat = ringShader(26); partnerMat.uniforms.col.value.set(...hex3('#ff9f43'));
+const partner = marker(partnerMat, scene);
+const markMat = ringShader(16); markMat.uniforms.col.value.set(...hex3('#ff9f43'));
+const MAXMARKS = 400;
+const marks = (() => {
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(MAXMARKS * 3), 3)); g.setDrawRange(0, 0);
+  const m = new THREE.Points(g, markMat); m.frustumCulled = false; m.renderOrder = 3; scene.add(m); return m;
+})();
+const orbit = line(257, 0.85), nadir = line(2, 0.35), sight = line(2, 0.7), pairLine = line(2, 0.9);
+pairLine.material.color.set('#ff9f43');
 sight.material.color.set('#ffd84d');
 
 function resize() {
   const w = canvas.clientWidth, h = canvas.clientHeight;
   if (!w || !h) return;
   renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
-  satMat.uniforms.pr.value = ringMat.uniforms.pr.value = obsMat.uniforms.pr.value = renderer.getPixelRatio();
+  satMat.uniforms.pr.value = ringMat.uniforms.pr.value = obsMat.uniforms.pr.value = partnerMat.uniforms.pr.value = markMat.uniforms.pr.value = renderer.getPixelRatio();
   if (w < 760 && sel >= 0) camera.setViewOffset(w, h, 0, h * 0.22, w, h); else camera.clearViewOffset();
 }
 const ro = new ResizeObserver(resize); ro.observe(canvas);
@@ -115,7 +124,8 @@ let cats = DEFAULT_CATS, sats = [], recs = [], N = 0, cursor = 0, points = null,
 const st = { P: null, Q: null, kep: null, t0: null };
 let vis, alive;
 const catOn = COLORS.map(() => true);
-let sel = -1, follow = false, fly = null, obs = null, passesDirty = true;
+let sel = -1, follow = false, fly = null, obs = null, passesDirty = true, mate = -1;
+let idIndex = new Map(), activity = { events: [], megaRecent: [], megaDaily: {} }, pairs = [], markIdx = [];
 const noradOf = (i) => sats[i].l1.slice(2, 7).trim();
 
 function setVis(i) { vis[i] = alive[i] && catOn[sats[i].cat] ? 1 : 0; }
@@ -158,7 +168,8 @@ function build(list, generated) {
   g.boundingSphere = new THREE.Sphere(new THREE.Vector3(), 1e4);
   points = new THREE.Points(g, satMat); points.frustumCulled = false; points.renderOrder = 2; scene.add(points);
   resyncAll();
-  renderLegend(); updateCount(); updateDataAge();
+  idIndex = new Map(sats.map((x, k) => [x.l1.slice(2, 7).trim(), k]));
+  renderLegend(); updateCount(); updateDataAge(); renderActivity();
   const again = keep ? sats.findIndex((s) => s.l1.slice(2, 7).trim() === keep) : -1;
   if (again >= 0 && vis[again]) select(again, false); else closeCard();
 }
@@ -190,7 +201,7 @@ function applyFilter() {
   if (sel >= 0 && !vis[sel]) closeCard();
   renderLegend(); updateCount(); overhead();
 }
-$('layers').addEventListener('click', () => {
+$('layers').addEventListener('click', () => { // mobile: show or hide the panel body
   const p = $('panel'), open = p.dataset.open !== 'true';
   p.dataset.open = open; $('layers').setAttribute('aria-expanded', open);
 });
@@ -246,23 +257,28 @@ canvas.addEventListener('pointermove', (e) => {
 canvas.addEventListener('pointerleave', () => { $('tip').hidden = true; });
 
 // ---------- selection & details ----------
-function select(i, flyTo) {
-  sel = i; follow = false; syncFollow(); passesDirty = true;
+function select(i, flyTo, withMate = -1) {
+  sel = i; mate = withMate; follow = false; syncFollow(); passesDirty = true;
+  partner.visible = pairLine.visible = mate >= 0;
+  try { history.replaceState(null, '', `#${noradOf(i)}`); } catch { /* sandboxed */ }
   const c = COLORS[sats[i].cat];
   orbit.material.color.set(c); nadir.material.color.set(c); ringMat.uniforms.col.value.set(...hex3(c));
   drawOrbit(); ring.visible = orbit.visible = nadir.visible = true;
   $('card').hidden = false; $('card').style.setProperty('--c', c); resize();
-  fillCard(true); renderPasses();
+  fillCard(true); renderPasses(); renderCardActivity();
   if (flyTo) {
     const t = tOf(simNow()), [X, Y, Z] = posAt(i, t), r = Math.hypot(X, Y, Z), o = i * 3;
-    const d = Math.max(camera.position.length(), r + 1.6), pos = new THREE.Vector3(X, Y, Z);
+    // look at the orbit from slightly above its plane; high orbits need a wider, flatter view to stay on screen
+    const high = r > 2, d = Math.max(camera.position.length(), r + 1.6, high ? r * 2.4 : 0), pos = new THREE.Vector3(X, Y, Z);
     const nrm = new THREE.Vector3(st.P[o], st.P[o + 1], st.P[o + 2]).cross(new THREE.Vector3(st.Q[o], st.Q[o + 1], st.Q[o + 2]));
-    startFly(pos.normalize().addScaledVector(nrm, 0.75).setLength(d));
+    startFly(pos.normalize().addScaledVector(nrm, high ? 0.35 : 0.75).setLength(d));
   }
 }
 function closeCard() {
-  sel = -1; follow = false; syncFollow();
-  $('card').hidden = true; ring.visible = orbit.visible = nadir.visible = sight.visible = false; resize();
+  const had = sel >= 0;
+  sel = -1; mate = -1; follow = false; syncFollow();
+  $('card').hidden = true; ring.visible = orbit.visible = nadir.visible = sight.visible = partner.visible = pairLine.visible = false; resize();
+  if (had) try { history.replaceState(null, '', location.pathname + location.search); } catch { /* sandboxed */ }
 }
 $('close').addEventListener('click', closeCard);
 $('follow').addEventListener('click', () => { follow = !follow; syncFollow(); });
@@ -508,13 +524,120 @@ async function loadData(first) {
     cats = d.cats || DEFAULT_CATS;
     build(d.sats.map(([name, l1, l2, cat, own, ld]) => ({ name, l1, l2, cat, own, ld })), d.generated);
     $('loader').hidden = true;
-    if (!first) toast(`New orbit data loaded: ${fmt(N)} objects`);
+    await loadActivity();
+    if (first) openFromHash(true);
+    else toast(`New orbit data loaded: ${fmt(N)} objects`);
   } catch (err) {
     if (first) $('loader').textContent = `Catalog failed to load (${err.message}). Reload the page to try again.`;
   }
 }
 let toastT = null;
 function toast(msg) { const t = $('toast'); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => (t.hidden = true), 4000); }
+
+// ---------- activity: maneuvers & close pairs ----------
+const ago2 = (iso) => { const m = (Date.now() - Date.parse(iso)) / 6e4; return m < 60 ? `${Math.max(1, Math.round(m))} min ago` : m < 2880 ? `${Math.round(m / 60)} h ago` : `${Math.round(m / 1440)} days ago`; };
+const ownerName = (c) => (c ? OWNERS[c] || c : 'unknown owner');
+const mFilter = { notable: true, routine: false, mega: false };
+async function loadActivity() {
+  const get = async (f) => { try { const r = await fetch(f, { cache: 'no-cache' }); return r.ok ? await r.json() : null; } catch { return null; } };
+  const [m, p] = await Promise.all([get('maneuvers.json'), get('proximity.json')]);
+  if (m) activity = m;
+  if (p) pairs = p.pairs || [];
+  renderActivity();
+  if (sel >= 0) renderCardActivity();
+}
+function maneuverRows() {
+  const rows = [];
+  for (const e of activity.events || []) if (e.routine ? mFilter.routine : mFilter.notable) rows.push(e);
+  if (mFilter.mega) for (const [id, to, dv, dA, kind] of activity.megaRecent || []) { const i = idIndex.get(id); if (i !== undefined) rows.push({ id, to, dv, dA, kind, name: sats[i].name, cat: sats[i].cat, detected: to }); }
+  return rows.sort((a, b) => b.to.localeCompare(a.to));
+}
+function renderActivity() {
+  if (!N) return;
+  const ev = activity.events || [], notable = ev.filter((e) => !e.routine).length, routine = ev.length - notable;
+  const mega = Object.values(activity.megaDaily || {}).reduce((s, d) => s + Object.values(d).reduce((a, b) => a + b, 0), 0);
+  $('mcount').textContent = `${fmt(notable)} unusual · ${fmt(routine)} station-keeping · ${fmt(mega)} mega-constellation burns`;
+  const rows = maneuverRows().filter((e) => idIndex.has(e.id)).slice(0, 60);
+  $('mlist').innerHTML = rows.length ? rows.map((e) => `<li><button class="arow" data-i="${idIndex.get(e.id)}"><span class="dot k${sats[idIndex.get(e.id)].cat}"></span>
+    <span class="nm">${esc(e.name)}</span><span class="val">≈${esc(fmt(e.dv, 1))} m/s</span><span class="sub">${esc(e.kind)} · ${esc(ago2(e.to))}</span></button></li>`).join('')
+    : '<li class="muted small">Nothing in this view yet. The detector compares each new element set with the previous one, every 2 hours.</li>';
+  const shown = pairs.filter((p) => idIndex.has(p.a) && idIndex.has(p.b));
+  $('pcount').textContent = `${fmt(shown.length)} pairs stay close for 6 h or more`;
+  $('pairlist').innerHTML = shown.map((p, k) => {
+    const isNew = Date.now() - Date.parse(p.firstSeen) < 864e5;
+    return `<li><button class="arow" data-p="${k}"><span class="dot k${p.catA}"></span><span class="nm">${esc(p.nameA)} ↔ ${esc(p.nameB)}</span><span class="val">${esc(fmt(p.minKm, 0))} km</span>
+    <span class="sub">${isNew ? '<span class="new">New</span> · ' : ''}${esc(p.regime)} · ${esc(fmt(p.hours, 0))} h close · ${esc(ownerName(p.ownerA))} / ${esc(ownerName(p.ownerB))}</span></button></li>`;
+  }).join('') || '<li class="muted small">No sustained close pairs in the next 24 h.</li>';
+  const cut = Date.now() - 48 * 3.6e6, set = new Set();
+  for (const e of ev) if (!e.routine && Date.parse(e.to) >= cut && idIndex.has(e.id)) set.add(idIndex.get(e.id));
+  for (const p of shown) { set.add(idIndex.get(p.a)); set.add(idIndex.get(p.b)); }
+  markIdx = [...set];
+  marks.visible = $('marks').checked && markIdx.length > 0;
+  const fresh = shown.filter((p) => Date.now() - Date.parse(p.firstSeen) < 864e5).length + ev.filter((e) => !e.routine && Date.now() - Date.parse(e.to) < 864e5).length;
+  $('abadge').textContent = fresh; $('abadge').hidden = !fresh;
+}
+$('mfilters').addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  mFilter[b.dataset.f] = !mFilter[b.dataset.f]; b.setAttribute('aria-pressed', mFilter[b.dataset.f]); renderActivity();
+});
+$('mlist').addEventListener('click', (e) => { const b = e.target.closest('[data-i]'); if (b) choose(+b.dataset.i); });
+$('pairlist').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-p]'); if (!b) return;
+  const p = pairs.filter((x) => idIndex.has(x.a) && idIndex.has(x.b))[+b.dataset.p];
+  const i = idIndex.get(p.a), j = idIndex.get(p.b);
+  for (const k of [i, j]) if (!catOn[sats[k].cat]) { catOn[sats[k].cat] = true; applyFilter(); }
+  select(i, true, j);
+});
+$('marks').addEventListener('change', () => { marks.visible = $('marks').checked && markIdx.length > 0; });
+function renderCardActivity() {
+  if (sel < 0) return;
+  const id = noradOf(sel), rows = [];
+  for (const e of activity.events || []) if (e.id === id) rows.push(`<li><div class="arow"><span></span><span class="nm">${esc(e.kind)}</span><span class="val">≈${esc(fmt(e.dv, 1))} m/s</span><span class="sub">${e.dA ? `Δa ${e.dA > 0 ? '+' : ''}${esc(fmt(e.dA, 1))} km · ` : ''}${esc(ago2(e.to))}</span></div></li>`);
+  for (const [mid, to, dv, dA, kind] of activity.megaRecent || []) if (mid === id) rows.push(`<li><div class="arow"><span></span><span class="nm">${esc(kind)}</span><span class="val">≈${esc(fmt(dv, 1))} m/s</span><span class="sub">Δa ${dA > 0 ? '+' : ''}${esc(fmt(dA, 1))} km · ${esc(ago2(to))}</span></div></li>`);
+  for (const p of pairs) {
+    if (p.a !== id && p.b !== id) continue;
+    const other = p.a === id ? p.b : p.a, j = idIndex.get(other); if (j === undefined) continue;
+    rows.push(`<li><button class="arow" data-mate="${j}"><span class="dot k${sats[j].cat}"></span><span class="nm">Close to ${esc(sats[j].name)}</span><span class="val">${esc(fmt(p.minKm, 0))} km</span><span class="sub">${esc(fmt(p.hours, 0))} h within the next 24 h · ${esc(ownerName(sats[j].own))}</span></button></li>`);
+  }
+  $('cactlist').innerHTML = rows.join(''); $('cact').hidden = !rows.length;
+}
+$('cactlist').addEventListener('click', (e) => { const b = e.target.closest('[data-mate]'); if (b) { const j = +b.dataset.mate; partner.visible = pairLine.visible = true; mate = j; } });
+
+// ---------- tabs ----------
+const TABS = ['layers', 'sky', 'activity'];
+function showTab(name) {
+  for (const t of TABS) { $(`t-${t}`).setAttribute('aria-selected', t === name); $(`p-${t}`).hidden = t !== name; }
+  store.set('sr24-tab', name);
+}
+$('panel').querySelector('.tabs').addEventListener('click', (e) => { const b = e.target.closest('[role=tab]'); if (b) showTab(b.id.slice(2)); });
+$('panel').querySelector('.tabs').addEventListener('keydown', (e) => {
+  if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+  const k = TABS.indexOf(TABS.find((t) => $(`t-${t}`).getAttribute('aria-selected') === 'true'));
+  const n = TABS[(k + (e.key === 'ArrowRight' ? 1 : TABS.length - 1)) % TABS.length]; showTab(n); $(`t-${n}`).focus();
+});
+showTab(TABS.includes(store.get('sr24-tab')) ? store.get('sr24-tab') : 'layers');
+
+// ---------- deep links & sharing ----------
+function openFromHash(first) {
+  const m = /^#([0-9A-Z]{1,9})$/.exec(location.hash);
+  if (!m) return;
+  const i = idIndex.get(m[1]);
+  if (i === undefined) { if (first) toast(`NORAD ${m[1]} is not in the active catalog`); return; }
+  if (i !== sel) choose(i);
+}
+addEventListener('hashchange', () => openFromHash(false));
+function shareUrl(i) { return new URL(`s/${noradOf(i)}.html`, location.href.replace(/[#?].*$/, '').replace(/index\.html$/, '')).href; }
+$('share').addEventListener('click', async () => {
+  if (sel < 0) return;
+  const s = sats[sel], url = shareUrl(sel);
+  let text = `${s.name} live on satradar24`;
+  const next = passes && passes.kind === 'passes' && passes.list.find((x) => x.visible && x.rise > Date.now());
+  if (obs && next) text += ` · visible over me ${dayLabel(next.rise).toLowerCase()} at ${localTime(next.rise)}`;
+  try {
+    if (navigator.share) { await navigator.share({ title: `${s.name} · satradar24`, text, url }); return; }
+  } catch (err) { if (err && err.name === 'AbortError') return; }
+  try { await navigator.clipboard.writeText(`${text}\n${url}`); toast('Link copied'); } catch { toast(url); }
+});
 
 // ---------- loop ----------
 const tmp = new THREE.Vector3();
@@ -544,7 +667,17 @@ function frame() {
       sight.visible = up;
       if (up) { sight.geometry.attributes.position.array.set([o.px * 1.003, o.py * 1.003, o.pz * 1.003, X, Y, Z]); sight.geometry.attributes.position.needsUpdate = true; }
     }
+    if (mate >= 0) {
+      const [A, B, C] = posAt(mate, t);
+      partner.geometry.attributes.position.array.set([A, B, C]); partner.geometry.attributes.position.needsUpdate = true;
+      pairLine.geometry.attributes.position.array.set([X, Y, Z, A, B, C]); pairLine.geometry.attributes.position.needsUpdate = true;
+    }
     if (follow && !fly) camera.position.lerp(tmp.set(X, Y, Z).setLength(camera.position.length()), 0.08);
+  }
+  if (markIdx.length && marks.visible) {
+    const arr = marks.geometry.attributes.position.array; let n = 0;
+    for (const i of markIdx) { if (!vis[i] || n >= MAXMARKS) continue; const p = posAt(i, t); arr[n * 3] = p[0]; arr[n * 3 + 1] = p[1]; arr[n * 3 + 2] = p[2]; n++; }
+    marks.geometry.setDrawRange(0, n); marks.geometry.attributes.position.needsUpdate = true;
   }
   if (fly) {
     const k = Math.min(1, (performance.now() - fly.t) / 1100), e = k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;

@@ -1,43 +1,64 @@
 # satradar24
 
-Real-time 3D tracker for every active satellite — like Flightradar24, but for orbit.
+**Every active satellite, live — plus the ones that just moved.**
 
-**Live:** https://isioz.github.io/satradar24/
+[![Build and deploy](https://github.com/IsiOz/satradar24/actions/workflows/deploy.yml/badge.svg)](https://github.com/IsiOz/satradar24/actions/workflows/deploy.yml)
+[![Tests](https://github.com/IsiOz/satradar24/actions/workflows/ci.yml/badge.svg)](https://github.com/IsiOz/satradar24/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/IsiOz/satradar24/actions/workflows/codeql.yml/badge.svg)](https://github.com/IsiOz/satradar24/actions/workflows/codeql.yml)
+[![Validated against Skyfield](https://img.shields.io/badge/passes-validated%20against%20Skyfield-2ea44f)](docs/METHOD.md#passes)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
+### ▶ [Open the live tracker](https://isioz.github.io/satradar24/)
+
+![satradar24 demo: globe, ISS orbit at 100x speed, a close GEO pair](docs/demo.gif)
+
+15,000+ satellites on a 3D globe, updated from CelesTrak every 2 hours. Like Flightradar24, but for orbit — with a security analyst's twist:
+
+- **Maneuver detector** — every new element set is compared with the previous one. Orbit raises, plane changes and GEO relocations show up with an estimated delta-v.
+- **Proximity watch** — satellites of *different* owners that stay within tens of km of each other for hours. In GEO, that is where inspection satellites show up.
+- **Your sky** — what is above you right now, and the next passes of any satellite, with "visible to the eye" flags.
+- **Time machine** — pause, 1×–1000×, scrub −24 h to +72 h. "Watch" jumps straight to a pass.
+- **Shareable** — every satellite has its own link with a preview card: `isioz.github.io/satradar24/s/25544.html`
+- **Feed + dataset** — [Atom feed](https://isioz.github.io/satradar24/feed.xml) of unusual maneuvers and new close pairs; full history as NDJSON on the [`data` branch](https://github.com/IsiOz/satradar24/tree/data).
+
+Keys: `/` search · `Space` pause · `L` live · `Esc` close
 
 ## How it works
 
-Satellites don't broadcast their position the way planes do with ADS-B. Their positions are *predicted* from public orbital elements.
-
 ```
-CelesTrak ──every 2 h──▶ GitHub Action ──▶ GitHub Pages (sats.json) ──every 10 min──▶ browser
-                                                                                    SGP4 + GPU
+CelesTrak ──every 2 h──▶ GitHub Action ──────────────▶ GitHub Pages ──every 10 min──▶ browser
+                          fetch · detect maneuvers      sats.json                    SGP4 + GPU
+                          · find close pairs            maneuvers.json
+                                  │                     proximity.json · feed.xml
+                                  └──▶ data branch (NDJSON archive)
 ```
 
-1. **Data** — `scripts/fetch-data.mjs` downloads the CelesTrak active catalog (~16k objects) every 2 h, plus group lists and SATCAT (owner, launch date) once a day. Downloads are cached; if CelesTrak refuses, the last good copy is used.
-2. **Propagation** — the browser runs SGP4 (`satellite.js`) on a round-robin, ~600 satellites per frame. Each SGP4 state is turned into a two-body ellipse, and the vertex shader moves every satellite along its ellipse at 60 fps. The error vs. full SGP4 stays under ~1 km, even at 1000× speed.
-3. **Passes** — full SGP4 + look angles for the selected satellite over your location, 3 days ahead, rise/set refined by bisection. "Visible to the eye" = satellite in sunlight and the sun more than 6° below your horizon.
+Satellites don't broadcast their position the way planes do with ADS-B. Positions are **predicted** from public orbital elements:
 
-## Features
+1. **Browser** — SGP4 (`satellite.js`) recomputes ~600 satellites per frame. Each result becomes a two-body ellipse, and the vertex shader moves every satellite along it at 60 fps. Error vs. full SGP4: ~1 km at 1000× speed.
+2. **Passes** — full SGP4 + look angles, horizon crossings refined by bisection. CI checks 159 passes against [Skyfield](https://rhodesmill.org/skyfield/): rise/set within 3 s, culmination within 0.2°.
+3. **Maneuvers** — propagate the previous element set to the new epoch, compare semi-major axis and orbit plane, convert to delta-v. Thresholds calibrated on 3 weeks of history (~200k element-set pairs).
+4. **Proximity** — 24 h of positions for all satellites in 10-min steps, spatial grid, pairs that stay close for ≥ 6 h. Same launch, same owner, same constellation and docked objects are filtered out.
 
-- 3D globe with day/night, 9 satellite groups, search by name or NORAD ID
-- Click a satellite: altitude, speed, position, orbit, owner, launch date, element age, orbit path
-- Your sky: satellites above you now, upcoming passes, "Watch" jumps to a pass
-- Time controls: pause, 1×–1000×, scrub −24 h to +72 h
-- New data loads in the background, no reload
+Details and limits: **[docs/METHOD.md](docs/METHOD.md)**. Everything here is a *candidate* from public data, accurate to about 1 km in LEO and a few km in GEO — not an observation, and not proof of intent.
 
-Keys: `/` search · `Space` pause · `L` live · `Esc` close
+## Security
+
+Static site, no backend, no accounts, no cookies. Your location stays in your browser. Strict Content-Security-Policy, all external data rendered as text, every GitHub Action pinned to a commit SHA, least-privilege workflow permissions, and the job that runs npm code has read-only access. See [SECURITY.md](SECURITY.md).
 
 ## Develop
 
 ```sh
 npm ci
-npm run data     # fetch CelesTrak into .cache/ and write dist/sats.json
-npm run build    # bundle src/ + copy web/ into dist/
-npm run serve    # http://localhost:8080
+npm run data      # fetch CelesTrak into .cache/, write dist/sats.json
+npm run analyze   # maneuvers, close pairs, feed (needs the deployed site or PREV_DIR)
+npm run build     # bundle, share pages, CSP
+npm run serve     # http://localhost:8080
+npm test          # SGP4/GPU error, maneuver fixtures, passes vs Skyfield (needs: pip install skyfield)
 ```
 
-`npm run data -- --offline` processes the cache without network access.
+## Credits
 
-## Data
+Orbital elements and SATCAT: [CelesTrak](https://celestrak.org) (Dr. T.S. Kelso). Propagation: [satellite.js](https://github.com/shashwatak/satellite-js). Rendering: [three.js](https://threejs.org). Coastlines: [Natural Earth](https://www.naturalearthdata.com) via world-atlas.
 
-Orbital elements and SATCAT: [CelesTrak](https://celestrak.org) (Dr. T.S. Kelso), from the US Space Force's public catalog. Positions are predictions; accuracy for low orbits degrades over days.
+MIT License.
