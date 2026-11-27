@@ -1,0 +1,58 @@
+name: Build and deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 */2 * * *' # CelesTrak updates its data every 2 h
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Restore CelesTrak cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/celestrak
+          key: celestrak-${{ github.run_id }}
+          restore-keys: celestrak-
+      - name: Fetch orbit data
+        run: npm run data
+      - name: Save CelesTrak cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/celestrak
+          key: celestrak-${{ github.run_id }}
+      - run: npm run build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
