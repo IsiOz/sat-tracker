@@ -1,6 +1,8 @@
 # Method
 
-Sat Tracker uses only public two-line element sets (TLEs) from CelesTrak. Nothing here is a direct observation. Every result is a candidate with known limits.
+Sat Tracker uses only public general perturbations (GP) element sets from CelesTrak. Nothing here is a direct observation. Every result is a candidate with known limits.
+
+The pipeline downloads the element sets in OMM form (CSV), because since 2026-07-11 new objects get catalog numbers of 100000 and up, and CelesTrak does not publish those as TLEs. It then writes classic TLE lines for SGP4, with Alpha-5 catalog fields (A0000 = 100000). For objects below 100000 these lines are identical to CelesTrak's own TLEs (checked in `tests/omm.mjs`).
 
 ## Positions
 

@@ -1,17 +1,21 @@
 // Builds dist/sats.json from CelesTrak.
-// - Active catalog (TLE): downloaded on every run (the workflow runs every 2 h, CelesTrak's update rate).
+// - Active catalog: downloaded on every run (the workflow runs every 2 h, CelesTrak's update rate).
 // - Group lists + SATCAT (categories, owner, launch date): refreshed at most once per day.
+// - GP data comes as OMM CSV: since 2026-07-11 new objects have catalog numbers of 100000+, and CelesTrak
+//   publishes those only in the OMM formats, not as TLE. scripts/lib/omm.mjs writes the TLE lines that
+//   the app and the analysis read (Alpha-5 catalog field for numbers 100000+).
 // - Downloads are cached in .cache/celestrak (persisted by actions/cache). If CelesTrak refuses or
 //   fails, the last good copy is used; with no copy at all, the currently deployed sats.json is reused.
 // Usage: node scripts/fetch-data.mjs [--offline]   (--offline: process the cache only, no network)
 import fs from 'node:fs';
 import path from 'node:path';
+import { csvRows, ommRecords, ommToTle } from './lib/omm.mjs';
 
 const CACHE = '.cache/celestrak';
 const OUT = 'dist/sats.json';
 const DEPLOYED = process.env.DEPLOYED_URL || 'https://isioz.github.io/sat-tracker/sats.json';
 const UA = 'Sat Tracker (+https://github.com/IsiOz/sat-tracker)';
-const GP = (g) => `https://celestrak.org/NORAD/elements/gp.php?GROUP=${encodeURIComponent(g)}&FORMAT=tle`;
+const GP = (g) => `https://celestrak.org/NORAD/elements/gp.php?GROUP=${encodeURIComponent(g)}&FORMAT=csv`;
 const DAY = 22 * 3600e3;
 const offline = process.argv.includes('--offline');
 
@@ -33,17 +37,6 @@ fs.mkdirSync(path.dirname(OUT), { recursive: true });
 const metaFile = path.join(CACHE, 'meta.json');
 const meta = fs.existsSync(metaFile) ? JSON.parse(fs.readFileSync(metaFile, 'utf8')) : {};
 const saveMeta = () => fs.writeFileSync(metaFile, JSON.stringify(meta, null, 1));
-
-function parseTle(txt) {
-  const L = txt.split(/\r?\n/).map((l) => l.trimEnd()).filter(Boolean), out = [];
-  for (let i = 0; i < L.length; i++) {
-    if (L[i].startsWith('1 ') && L[i + 1]?.startsWith('2 ') && L[i].length >= 69 && L[i + 1].length >= 69) {
-      const name = i > 0 && !L[i - 1].startsWith('2 ') && !L[i - 1].startsWith('1 ') ? L[i - 1].replace(/^0 /, '').trim() : L[i].slice(2, 7).trim();
-      out.push([name, L[i], L[i + 1]]); i++;
-    }
-  }
-  return out;
-}
 
 async function get(url, validate) {
   const res = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(60e3) });
@@ -69,10 +62,14 @@ async function cached(file, url, maxAge, validate) {
   }
 }
 
-const tleCheck = (min) => (b) => (parseTle(b).length >= min ? null : `fewer than ${min} element sets`);
+const gpCheck = (min) => (b) => {
+  const r = ommRecords(b);
+  return !r ? 'not GP data in OMM CSV form' : r.length < min ? `fewer than ${min} element sets` : null;
+};
+const readOmm = (file) => { const p = path.join(CACHE, file); return fs.existsSync(p) ? ommRecords(fs.readFileSync(p, 'utf8')) || [] : []; };
 
 // 1. Active catalog. Always attempted; CelesTrak answers 403 when asked twice within its 2 h update cycle.
-if (!(await cached('active.tle', GP('active'), 0, tleCheck(5000)))) {
+if (!(await cached('active.csv', GP('active'), 0, gpCheck(5000)))) {
   console.warn('::warning::No active catalog available; reusing the deployed sats.json');
   try {
     const keep = await get(DEPLOYED, (b) => (b.startsWith('{') ? null : 'not JSON'));
@@ -86,39 +83,17 @@ if (!(await cached('active.tle', GP('active'), 0, tleCheck(5000)))) {
 
 // 2. Group lists and SATCAT, once a day. Failures fall back to name rules / no metadata.
 const groups = [...new Set(CATS.flatMap(([, g]) => g))];
-for (const g of groups) await cached(`group-${g}.tle`, GP(g), DAY, tleCheck(1));
+for (const g of groups) await cached(`group-${g}.csv`, GP(g), DAY, gpCheck(1));
 await cached('satcat.csv', 'https://celestrak.org/pub/satcat.csv', DAY, (b) => (b.startsWith('OBJECT_NAME,') ? null : 'unexpected SATCAT format'));
 
-// 3. Process.
-const idOf = (l1) => l1.slice(2, 7).trim();
-const sets = CATS.map(([, gs]) => {
-  const s = new Set();
-  for (const g of gs) {
-    const p = path.join(CACHE, `group-${g}.tle`);
-    if (fs.existsSync(p)) for (const [, l1] of parseTle(fs.readFileSync(p, 'utf8'))) s.add(idOf(l1));
-  }
-  return s;
-});
-const catOf = (id, name) => {
-  for (let k = 0; k < CATS.length - 1; k++) if (sets[k].has(id)) return k;
+// 3. Process. Catalog numbers are compared as numbers here; the app reads them from the TLE lines.
+const sets = CATS.map(([, gs]) => new Set(gs.flatMap((g) => readOmm(`group-${g}.csv`).map((o) => +o.NORAD_CAT_ID))));
+const catOf = (n, name) => {
+  for (let k = 0; k < CATS.length - 1; k++) if (sets[k].has(n)) return k;
   for (let k = 0; k < CATS.length - 1; k++) if (CATS[k][2]?.test(name)) return k;
   return CATS.length - 1;
 };
 
-function csvRows(txt) {
-  const rows = [];
-  for (const line of txt.split(/\r?\n/)) {
-    if (!line) continue;
-    const f = []; let cur = '', q = false;
-    for (let i = 0; i < line.length; i++) {
-      const c = line[i];
-      if (q) { if (c === '"' && line[i + 1] === '"') { cur += '"'; i++; } else if (c === '"') q = false; else cur += c; }
-      else if (c === '"') q = true; else if (c === ',') { f.push(cur); cur = ''; } else cur += c;
-    }
-    f.push(cur); rows.push(f);
-  }
-  return rows;
-}
 const satcat = new Map();
 const scPath = path.join(CACHE, 'satcat.csv');
 if (fs.existsSync(scPath)) {
@@ -127,14 +102,18 @@ if (fs.existsSync(scPath)) {
   for (const r of rows) satcat.set(String(+r[iId]), [r[iOwn] || '', r[iLd] || '']);
 }
 
-const active = parseTle(fs.readFileSync(path.join(CACHE, 'active.tle'), 'utf8'));
-const counts = CATS.map(() => 0);
-const sats = active.map(([name, l1, l2]) => {
-  const id = idOf(l1), c = catOf(id, name), [own, ld] = satcat.get(String(+id)) || ['', ''];
+const counts = CATS.map(() => 0), sats = [];
+let skipped = 0, sixDigit = 0;
+for (const o of readOmm('active.csv')) {
+  const tle = ommToTle(o);
+  if (!tle) { skipped++; continue; } // a value that does not fit the TLE format (e.g. catalog number above 339999)
+  const n = +o.NORAD_CAT_ID, name = o.OBJECT_NAME || String(n), c = catOf(n, name), [own, ld] = satcat.get(String(n)) || ['', ''];
+  if (n >= 100000) sixDigit++;
   counts[c]++;
-  return [name, l1, l2, c, own, ld];
-});
-const generated = new Date(meta['active.tle'] || Date.now()).toISOString();
+  sats.push([name, tle[0], tle[1], c, own, ld]);
+}
+if (skipped) console.warn(`::warning::${skipped} element sets do not fit the TLE format and were left out`);
+const generated = new Date(meta['active.csv'] || Date.now()).toISOString();
 fs.writeFileSync(OUT, JSON.stringify({ generated, source: 'CelesTrak', cats: CATS.map(([n]) => n), sats }));
-console.log(`${sats.length} objects, data fetched ${generated}`);
+console.log(`${sats.length} objects (${sixDigit} with catalog numbers 100000+), data fetched ${generated}`);
 console.log(CATS.map(([n], k) => `  ${n}: ${counts[k]}`).join('\n'));

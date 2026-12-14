@@ -97,6 +97,9 @@ body.sim .pulse{background:var(--acc);animation:none}
 .src{font-size:13px;color:var(--mute)}
 .src p{margin:0 0 8px}
 .src a{color:var(--ink)}
+.legal{margin:10px 0 0;font-size:13px;color:var(--mute)}
+.legal a{color:var(--ink)}
+.stalebar{margin:8px 0 0;padding:6px 10px;border-radius:8px;background:rgba(255,159,67,.14);color:#ff9f43;font-size:13px}
 #layers{display:none;margin-left:auto}
 .search{position:fixed;top:16px;right:16px;width:min(340px,calc(100% - 344px))}
 #q{width:100%;height:46px;padding:0 16px 0 42px;border-radius:12px;border:1px solid var(--line);background:var(--panel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%238c9bb0' stroke-width='2'%3E%3Ccircle cx='8' cy='8' r='6'/%3E%3Cpath d='m13 13 4 4'/%3E%3C/svg%3E") 14px 50%/18px no-repeat;color:var(--ink);font:16px Barlow,sans-serif;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
@@ -182,6 +185,7 @@ body.sim #simoff{color:var(--acc)}
   </div>
   <div class="live"><span id="count" class="num">0</span><span>objects tracked</span></div>
   <div class="clockrow"><span class="pulse" aria-hidden="true"></span><span id="mode">Live</span><span id="clock" class="num">--:--:-- UTC</span></div>
+  <p id="stalebar" class="stalebar" role="status" hidden></p>
   <div class="rest">
     <div class="tabs" role="tablist" aria-label="Panel">
       <button role="tab" id="t-layers" aria-controls="p-layers" aria-selected="true">Layers</button>
@@ -221,9 +225,10 @@ body.sim #simoff{color:var(--acc)}
     <div class="sec src">
       <p id="snap">Loading orbit data…</p>
       <p>Positions are calculated in your browser with SGP4 from public orbital elements by <a href="https://celestrak.org" target="_blank" rel="noopener">CelesTrak</a>. <a href="https://github.com/IsiOz/sat-tracker" target="_blank" rel="noopener">Source on GitHub</a>.</p>
-      <p><!--legal--><a href="legal.html">Impressum &amp; privacy</a> · <!--/legal--><a href="THIRD_PARTY_LICENSES.txt">Licenses</a> · No cookies, no tracking.</p>
+      <p><a href="THIRD_PARTY_LICENSES.txt">Licenses</a> · No cookies, no tracking.</p>
     </div>
   </div>
+  <!--legal--><p class="legal"><a href="legal.html#impressum">Impressum</a> · <a href="legal.html#datenschutz">Datenschutz</a></p><!--/legal-->
 </section>
 
 <div class="search" role="search">

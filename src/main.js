@@ -6,6 +6,7 @@ import { eciToGeodetic } from '../node_modules/satellite.js/dist/transforms.js';
 import { sunPos } from '../node_modules/satellite.js/dist/sun.js';
 import { R, MU, jd, propagate, stateToKep, kepPos, KEPLER_GLSL } from './orbit.js';
 import { observer, predictPasses, compass, sunlit, sunEci } from './passes.js';
+import { catnrOf } from './catnr.js';
 
 const COLORS = ['#ffffff', '#8fb4d9', '#e07bd6', '#ff9f43', '#ff6b6b', '#ffd84d', '#5fe0a0', '#4dd2ff', '#a3a8b4'];
 const SIZES = [6, 1.9, 2.4, 2.4, 2.4, 3.4, 2.6, 2.6, 2.2];
@@ -126,7 +127,7 @@ let vis, alive;
 const catOn = COLORS.map(() => true);
 let sel = -1, follow = false, fly = null, obs = null, passesDirty = true, mate = -1;
 let idIndex = new Map(), activity = { events: [], megaRecent: [], megaDaily: {} }, pairs = [], markIdx = [];
-const noradOf = (i) => sats[i].l1.slice(2, 7).trim();
+const noradOf = (i) => catnrOf(sats[i].l1);
 
 function setVis(i) { vis[i] = alive[i] && catOn[sats[i].cat] ? 1 : 0; }
 function prop(i, ms) {
@@ -168,9 +169,9 @@ function build(list, generated) {
   g.boundingSphere = new THREE.Sphere(new THREE.Vector3(), 1e4);
   points = new THREE.Points(g, satMat); points.frustumCulled = false; points.renderOrder = 2; scene.add(points);
   resyncAll();
-  idIndex = new Map(sats.map((x, k) => [x.l1.slice(2, 7).trim(), k]));
+  idIndex = new Map(sats.map((x, k) => [catnrOf(x.l1), k]));
   renderLegend(); updateCount(); updateDataAge(); renderActivity();
-  const again = keep ? sats.findIndex((s) => s.l1.slice(2, 7).trim() === keep) : -1;
+  const again = keep ? (idIndex.get(keep) ?? -1) : -1;
   if (again >= 0 && vis[again]) select(again, false); else closeCard();
 }
 
@@ -179,6 +180,10 @@ function updateDataAge() {
   if (!dataGen) return;
   const d = new Date(dataGen), min = Math.round((Date.now() - d) / 6e4);
   $('snap').textContent = `Orbit data from CelesTrak, fetched ${d.toUTCString().slice(17, 22)} UTC (${min < 90 ? `${Math.max(0, min)} min` : `${fmt(min / 60, 1)} h`} ago). The page checks for new data every 10 min.`;
+  // The pipeline normally refreshes the data several times a day. Older than a day means it has stopped.
+  const old = min > 24 * 60, bar = $('stalebar');
+  bar.hidden = !old;
+  if (old) bar.textContent = `Orbit data is ${min < 2880 ? `${fmt(min / 60)} hours` : `${fmt(min / 1440)} days`} old. Positions can be off by tens to hundreds of km.`;
 }
 
 // ---------- legend ----------
@@ -416,12 +421,14 @@ function overhead() {
 $('overhead').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) select(+b.dataset.i, true); });
 
 function setObs(lat, lon, label) {
+  // About 1 km is plenty for pass predictions; nothing more precise is used or stored.
+  lat = Math.round(lat * 100) / 100; lon = Math.round(lon * 100) / 100;
   obs = { lat, lon, label };
   store.set('sr24-obs', obs);
   const la = lat / DEG, lo = lon / DEG;
   obsMark.geometry.attributes.position.array.set([Math.cos(la) * Math.cos(lo) * 1.003, Math.sin(la) * 1.003, -Math.cos(la) * Math.sin(lo) * 1.003]);
   obsMark.geometry.attributes.position.needsUpdate = true; obsMark.visible = true;
-  $('lat-in').value = fmt(lat, 4).replace(/,/g, ''); $('lon-in').value = fmt(lon, 4).replace(/,/g, '');
+  $('lat-in').value = fmt(lat, 2).replace(/,/g, ''); $('lon-in').value = fmt(lon, 2).replace(/,/g, '');
   $('locnow').textContent = `${label}: ${fmt(Math.abs(lat), 2)}° ${lat >= 0 ? 'N' : 'S'}, ${fmt(Math.abs(lon), 2)}° ${lon >= 0 ? 'E' : 'W'}`;
   $('locset').hidden = false; $('locclear').hidden = false; $('locmsg').textContent = '';
   passesDirty = true; overhead(); if (sel >= 0) renderPasses();
