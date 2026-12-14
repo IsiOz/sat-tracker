@@ -16,7 +16,8 @@ Out of scope: the accuracy of public orbital data, and CelesTrak itself.
 
 ## How this repo is hardened
 
-- Static site, no backend, no cookies, no user accounts. Your location stays in your browser (`localStorage`) and is never sent anywhere.
+- Static site, no backend, no cookies, no user accounts. Your location stays in your browser (`localStorage`, rounded to about 1 km) and is never sent anywhere.
+- CI installs npm packages with `--ignore-scripts`: no install script of a dependency runs in the pipeline.
 - Strict Content-Security-Policy: scripts only from this origin, network requests only to this origin.
 - All data from outside (satellite names, IDs) is rendered as text, never as markup.
 - Every GitHub Action is pinned to a full commit SHA. Dependabot keeps actions and npm packages current.

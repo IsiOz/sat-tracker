@@ -20,7 +20,9 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
+      - run: npm ci --ignore-scripts
+      - name: OMM to TLE conversion and six-digit catalog numbers
+        run: node tests/omm.mjs
       - name: GPU ellipse vs full SGP4
         run: node tests/kepler.mjs
       - name: Maneuver detector on recorded element sets

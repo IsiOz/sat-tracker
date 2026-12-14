@@ -20,23 +20,37 @@ jobs:
     timeout-minutes: 20
     permissions:
       contents: read
+      pages: read # configure-pages reads the Pages settings; a private repository needs this permission
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      # The read-only token is used in this step only: it is not stored on disk or passed to later steps.
+      # Exit code 2 means "no data branch yet" (first run). Any other failure stops the build, because an
+      # empty archive here would overwrite the published dataset in the archive job.
       - name: Check out data archive (read-only)
+        env:
+          TOKEN: ${{ github.token }}
         run: |
-          if git ls-remote --exit-code --heads "https://github.com/${GITHUB_REPOSITORY}" data >/dev/null; then
-            git clone --quiet --depth 1 --branch data "https://github.com/${GITHUB_REPOSITORY}" archive
-          else
+          auth="$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          echo "::add-mask::$auth"
+          url="https://github.com/${GITHUB_REPOSITORY}"
+          rc=0
+          git -c http.extraHeader="AUTHORIZATION: basic $auth" ls-remote --exit-code --heads "$url" data >/dev/null || rc=$?
+          if [ "$rc" -eq 0 ]; then
+            git -c http.extraHeader="AUTHORIZATION: basic $auth" clone --quiet --depth 1 --branch data "$url" archive
+            rm -rf archive/.git
+          elif [ "$rc" -eq 2 ]; then
             mkdir archive
+          else
+            echo "::error::Cannot read the data branch (git exit code $rc). Stopping so the dataset is not overwritten."
+            exit 1
           fi
-          rm -rf archive/.git
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
+      - run: npm ci --ignore-scripts # no install scripts: none of the three packages needs one
       - id: pages
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
       - name: Restore CelesTrak cache
@@ -63,10 +77,15 @@ jobs:
         run: npm run build
         env:
           SITE_URL: ${{ steps.pages.outputs.base_url }}/
-          # Impressum & privacy page: set these under Settings > Secrets and variables > Actions > Variables
+          # Impressum & privacy page: set these under Settings > Secrets and variables > Actions > Variables.
+          # NAME, ADDRESS and EMAIL are required (address lines separated by ';'); the others are optional.
           OPERATOR_NAME: ${{ vars.OPERATOR_NAME }}
           OPERATOR_ADDRESS: ${{ vars.OPERATOR_ADDRESS }}
           OPERATOR_EMAIL: ${{ vars.OPERATOR_EMAIL }}
+          OPERATOR_REP: ${{ vars.OPERATOR_REP }}
+          OPERATOR_PHONE: ${{ vars.OPERATOR_PHONE }}
+          OPERATOR_REGISTER: ${{ vars.OPERATOR_REGISTER }}
+          OPERATOR_VAT: ${{ vars.OPERATOR_VAT }}
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: dist

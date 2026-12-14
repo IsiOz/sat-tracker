@@ -11,6 +11,7 @@
 // are left out, and so are docked objects.
 import { twoline2satrec } from '../../node_modules/satellite.js/dist/io.js';
 import { sgp4 } from '../../node_modules/satellite.js/dist/propagation.js';
+import { catnrOf } from '../../src/catnr.js';
 
 const MU = 398600.4418, RE = 6378.137, DEG = 180 / Math.PI;
 const MEGA = new Set([1, 2, 3, 4]); // Starlink, OneWeb, Kuiper, Qianfan & Guowang
@@ -29,7 +30,7 @@ export const THRESHOLDS = {
 const aOf = (nRadMin) => Math.cbrt(MU / ((nRadMin / 60) ** 2));
 const regime = (altKm, e) => (e > 0.25 ? 'HEO' : altKm < 2000 ? 'LEO' : altKm < 30000 ? 'MEO' : 'GEO');
 const epochMs = (rec) => (rec.jdsatepoch - 2440587.5) * 86400000;
-const id = (l1) => l1.slice(2, 7).trim();
+const id = catnrOf; // catalog number; Alpha-5 fields (100000+) become plain numbers
 const launch = (l1) => l1.slice(9, 14).trim(); // international designator: year + launch number
 
 function rec(s) {

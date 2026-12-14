@@ -4,6 +4,7 @@ import { build } from 'esbuild';
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
+import { catnrOf } from '../src/catnr.js';
 
 const copy = (from, to) => {
   for (const f of fs.readdirSync(from, { withFileTypes: true })) {
@@ -32,16 +33,22 @@ export function csp(html) {
 const SITE = (process.env.SITE_URL || 'https://isioz.github.io/sat-tracker/').replace(/\/?$/, '/');
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-// Impressum & privacy page: built only when the operator's details are configured
-// (repository variables OPERATOR_NAME, OPERATOR_ADDRESS, OPERATOR_EMAIL; address lines separated by ';').
-const op = { name: process.env.OPERATOR_NAME, address: process.env.OPERATOR_ADDRESS, email: process.env.OPERATOR_EMAIL };
+// Impressum & privacy page: built only when the operator's details are configured (repository variables).
+// Required: OPERATOR_NAME, OPERATOR_ADDRESS (lines separated by ';'), OPERATOR_EMAIL.
+// Optional: OPERATOR_REP (legal representative, e.g. the managing director), OPERATOR_PHONE,
+// OPERATOR_REGISTER (register court and number), OPERATOR_VAT (VAT ID). Empty optional fields drop their line.
+const env = (k) => (process.env[`OPERATOR_${k}`] || '').trim();
+const op = Object.fromEntries(['NAME', 'ADDRESS', 'EMAIL', 'REP', 'PHONE', 'REGISTER', 'VAT'].map((k) => [k, env(k)]));
+const hasLegal = Boolean(op.NAME && op.ADDRESS && op.EMAIL);
 let index = fs.readFileSync('dist/index.html', 'utf8').replaceAll('__SITE__', SITE);
-if (op.name && op.address && op.email) {
+if (hasLegal) {
   let legal = fs.readFileSync('scripts/legal-template.html', 'utf8')
-    .replaceAll('{{NAME}}', esc(op.name))
-    .replaceAll('{{ADDRESS}}', op.address.split(';').map((l) => esc(l.trim())).join('<br>'))
-    .replaceAll('{{EMAIL}}', esc(op.email))
+    .replace(/<!--opt:(\w+)-->([\s\S]*?)<!--\/opt:\1-->/g, (_, k, body) => (op[k] ? body : ''))
+    .replaceAll('{{ADDRESS}}', op.ADDRESS.split(';').map((l) => esc(l.trim())).filter(Boolean).join('<br>'))
+    .replaceAll('{{RESPONSIBLE}}', esc(op.REP || op.NAME))
     .replaceAll('{{UPDATED}}', new Date().toISOString().slice(0, 10));
+  for (const k of ['NAME', 'EMAIL', 'REP', 'PHONE', 'REGISTER', 'VAT']) legal = legal.replaceAll(`{{${k}}}`, esc(op[k]));
+  if (/\{\{\w+\}\}/.test(legal)) throw new Error('legal.html: unreplaced placeholder');
   fs.writeFileSync('dist/legal.html', legal.replace('__CSP__', csp(legal)));
 } else {
   console.warn('::warning::OPERATOR_NAME / OPERATOR_ADDRESS / OPERATOR_EMAIL not set: no Impressum & privacy page built');
@@ -67,7 +74,7 @@ if (fs.existsSync('dist/sats.json')) {
   fs.rmSync('dist/s', { recursive: true, force: true }); fs.mkdirSync('dist/s');
   const urls = [SITE];
   for (const [name, l1, l2, , owner, launched] of sats) {
-    const id = l1.slice(2, 7).trim();
+    const id = catnrOf(l1);
     const n = parseFloat(l2.slice(52, 63)), e = parseFloat(`0.${l2.slice(26, 33).trim()}`);
     const a = Math.cbrt(398600.4418 / ((n * 2 * Math.PI) / 86400) ** 2), alt = Math.round(a - 6378.137);
     const orbit = e > 0.25 ? 'highly elliptical orbit' : alt < 2000 ? `low Earth orbit at ${alt} km` : n > 0.98 && n < 1.02 ? 'geostationary orbit' : `orbit at ${alt.toLocaleString('en-US')} km`;
@@ -85,7 +92,7 @@ if (fs.existsSync('dist/sats.json')) {
 <meta property="og:url" content="${esc(url)}"><meta property="og:image" content="${SITE}og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta http-equiv="refresh" content="0; url=../#${id}">
-</head><body><p><a href="../#${id}">Track ${esc(name)} live on Sat Tracker</a></p></body></html>
+</head><body><p><a href="../#${id}">Track ${esc(name)} live on Sat Tracker</a></p>${hasLegal ? '<p><a href="../legal.html#impressum">Impressum</a> · <a href="../legal.html#datenschutz">Datenschutz</a></p>' : ''}</body></html>
 `);
   }
   fs.writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${esc(u)}</loc></url>`).join('\n')}\n</urlset>\n`);
