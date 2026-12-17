@@ -2994,3 +2994,609 @@
 {"detected":"2026-12-17T00:03:43.731Z","id":"51951","name":"2022-023F","cat":8,"owner":"PRC","regime":"LEO","kind":"orbit raise","from":"2026-12-15T15:26:25.572Z","to":"2026-12-16T12:01:36.736Z","dv":0.64,"dA":1.16,"dI":-0.0001,"alt":518,"mega":false,"routine":false}
 {"detected":"2026-12-17T00:03:43.731Z","id":"63291","name":"2025-055A","cat":8,"owner":"PRC","regime":"LEO","kind":"orbit raise","from":"2026-12-15T08:41:38.508Z","to":"2026-12-16T16:24:20.789Z","dv":0.59,"dA":1.08,"dI":-0.0001,"alt":520,"mega":false,"routine":false}
 {"detected":"2026-12-17T00:03:43.731Z","id":"64393","name":"ZHANGHENG 1-02 (CSES-2)","cat":8,"owner":"PRC","regime":"LEO","kind":"orbit raise","from":"2026-12-15T08:40:08.412Z","to":"2026-12-16T16:14:58.147Z","dv":0.34,"dA":0.61,"dI":0,"alt":500,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60391","cat":4,"kind":"orbit lower","from":"2026-12-14T16:15:40.646Z","to":"2026-12-16T17:05:50.529Z","dv":18.79,"dA":-37.6,"alt":985,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100330","name":"GLOBALSTAR M101","cat":7,"owner":"US","regime":"LEO","kind":"combined","from":"2026-12-12T17:16:39.628Z","to":"2026-12-16T20:12:13.062Z","dv":18.04,"dA":31.17,"dI":0.0007,"alt":1150,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"69813","cat":4,"kind":"orbit lower","from":"2026-12-15T22:47:06.844Z","to":"2026-12-16T23:42:32.498Z","dv":14.69,"dA":-29.88,"alt":1066,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101323","cat":4,"kind":"combined","from":"2026-12-15T17:34:36.156Z","to":"2026-12-16T12:55:59.928Z","dv":14.54,"dA":-20.97,"alt":1021,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101322","cat":4,"kind":"combined","from":"2026-12-15T17:48:53.036Z","to":"2026-12-16T13:10:21.267Z","dv":12.99,"dA":-21.23,"alt":1022,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"59500","cat":1,"kind":"combined","from":"2026-12-13T21:40:47.337Z","to":"2026-12-16T21:15:44.161Z","dv":12.61,"dA":-15.56,"alt":340,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101324","cat":4,"kind":"combined","from":"2026-12-15T17:41:33.057Z","to":"2026-12-16T13:03:01.538Z","dv":12.26,"dA":-21.03,"alt":1021,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101326","cat":4,"kind":"combined","from":"2026-12-15T17:20:17.348Z","to":"2026-12-16T21:28:55.720Z","dv":12.16,"dA":-23.59,"alt":1022,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100327","name":"GLOBALSTAR M099","cat":7,"owner":"US","regime":"LEO","kind":"combined","from":"2026-12-13T19:28:05.774Z","to":"2026-12-16T21:20:05.838Z","dv":12.05,"dA":20.83,"dI":0.0368,"alt":917,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101320","cat":4,"kind":"combined","from":"2026-12-15T14:33:43.579Z","to":"2026-12-16T16:56:53.938Z","dv":11.71,"dA":-21.71,"alt":1024,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101423","cat":4,"kind":"combined","from":"2026-12-15T16:19:16.701Z","to":"2026-12-16T17:25:27.628Z","dv":11.33,"dA":-22.32,"alt":1117,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"69861","cat":4,"kind":"orbit lower","from":"2026-12-16T04:05:31.082Z","to":"2026-12-16T20:07:22.805Z","dv":11.15,"dA":-22.68,"alt":1065,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101328","cat":4,"kind":"combined","from":"2026-12-15T17:06:16.981Z","to":"2026-12-16T14:12:38.744Z","dv":11.07,"dA":-21.53,"alt":1019,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101327","cat":4,"kind":"combined","from":"2026-12-15T17:13:27.266Z","to":"2026-12-16T12:34:20.555Z","dv":11,"dA":-21.88,"alt":1019,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101422","cat":4,"kind":"combined","from":"2026-12-15T16:27:29.824Z","to":"2026-12-16T13:59:08.946Z","dv":10.97,"dA":-22.07,"alt":1118,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101417","cat":4,"kind":"combined","from":"2026-12-15T17:10:30.714Z","to":"2026-12-16T14:44:37.913Z","dv":10.56,"dA":-21.04,"alt":1127,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101420","cat":4,"kind":"combined","from":"2026-12-15T16:43:50.037Z","to":"2026-12-16T14:16:25.503Z","dv":10.55,"dA":-21.26,"alt":1122,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101325","cat":4,"kind":"orbit lower","from":"2026-12-15T17:26:46.815Z","to":"2026-12-16T12:48:07.454Z","dv":10.54,"dA":-21.25,"alt":1020,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101416","cat":4,"kind":"combined","from":"2026-12-15T17:20:23.372Z","to":"2026-12-16T14:54:51.005Z","dv":10.46,"dA":-21.21,"alt":1129,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101321","cat":4,"kind":"combined","from":"2026-12-15T14:24:53.291Z","to":"2026-12-16T06:15:30.069Z","dv":9.84,"dA":-19.57,"alt":1020,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101419","cat":4,"kind":"combined","from":"2026-12-15T16:49:23.794Z","to":"2026-12-16T14:22:32.901Z","dv":9.74,"dA":-19.61,"alt":1125,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"69814","cat":4,"kind":"orbit lower","from":"2026-12-16T00:06:54.660Z","to":"2026-12-16T21:17:52.125Z","dv":9.65,"dA":-19.48,"alt":1029,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100328","name":"GLOBALSTAR M104","cat":7,"owner":"US","regime":"LEO","kind":"combined","from":"2026-12-15T02:33:55.176Z","to":"2026-12-16T20:04:36.162Z","dv":8.97,"dA":2.04,"dI":-0.0455,"alt":1377,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101418","cat":4,"kind":"orbit raise","from":"2026-12-15T17:03:20.421Z","to":"2026-12-16T14:33:51.291Z","dv":7.97,"dA":16.44,"alt":1137,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101421","cat":4,"kind":"orbit raise","from":"2026-12-15T16:36:33.206Z","to":"2026-12-16T12:18:01.107Z","dv":7.71,"dA":15.9,"alt":1132,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"69816","cat":4,"kind":"orbit raise","from":"2026-12-16T12:02:18.161Z","to":"2026-12-16T15:30:21.915Z","dv":7.27,"dA":14.63,"alt":1009,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100754","cat":1,"kind":"orbit raise","from":"2026-12-15T23:55:08.407Z","to":"2026-12-16T16:00:03.000Z","dv":6.67,"dA":11.98,"alt":472,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53603","cat":1,"kind":"combined","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":5.87,"dA":0.55,"alt":295,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101255","cat":1,"kind":"orbit raise","from":"2026-12-16T06:52:09.651Z","to":"2026-12-16T22:00:01.999Z","dv":5.63,"dA":9.88,"alt":372,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101131","name":"CAPELLA-22 (ACADIA-12)","cat":8,"owner":"US","regime":"LEO","kind":"combined","from":"2026-12-14T16:19:20.512Z","to":"2026-12-16T21:21:33.524Z","dv":5.3,"dA":1.08,"dI":0.0157,"alt":591,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63874","cat":1,"kind":"orbit lower","from":"2026-12-16T06:14:10.127Z","to":"2026-12-17T01:30:06.558Z","dv":5.29,"dA":-8.93,"alt":195,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101233","cat":1,"kind":"orbit raise","from":"2026-12-16T06:57:46.907Z","to":"2026-12-16T22:00:01.999Z","dv":5.25,"dA":9.22,"alt":371,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101234","cat":1,"kind":"orbit raise","from":"2026-12-16T07:35:05.085Z","to":"2026-12-16T22:00:01.999Z","dv":4.75,"dA":8.35,"alt":375,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"55761","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":3.84,"dA":0.05,"alt":408,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62912","cat":1,"kind":"plane change","from":"2026-12-16T10:22:14.837Z","to":"2026-12-16T22:00:01.999Z","dv":3.69,"dA":0.38,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101256","cat":1,"kind":"orbit raise","from":"2026-12-16T07:06:26.574Z","to":"2026-12-16T22:25:46.912Z","dv":3.49,"dA":6.13,"alt":368,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101462","cat":3,"kind":"orbit raise","from":"2026-12-16T05:28:10.695Z","to":"2026-12-16T22:00:01.999Z","dv":3.46,"dA":6.24,"alt":492,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101242","cat":1,"kind":"orbit raise","from":"2026-12-16T07:21:15.647Z","to":"2026-12-16T22:00:01.999Z","dv":3.43,"dA":6.03,"alt":377,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"45679","cat":1,"kind":"orbit lower","from":"2026-12-16T12:28:42.257Z","to":"2026-12-17T00:00:02.999Z","dv":3.34,"dA":-5.6,"alt":160,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"68350","name":"CENTISPACE-2 S1","cat":8,"owner":"PRC","regime":"LEO","kind":"combined","from":"2026-12-13T07:11:22.120Z","to":"2026-12-16T16:45:30.521Z","dv":3.13,"dA":4.12,"dI":0.0005,"alt":956,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101573","name":"RASSVET-3 48","cat":8,"owner":"CIS","regime":"LEO","kind":"orbit raise","from":"2026-12-16T04:08:46.051Z","to":"2026-12-16T17:47:41.591Z","dv":3.11,"dA":5.4,"dI":0.0001,"alt":319,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"68357","name":"CENTISPACE-2 S8","cat":8,"owner":"PRC","regime":"LEO","kind":"combined","from":"2026-12-12T23:24:29.199Z","to":"2026-12-16T19:26:03.657Z","dv":3.1,"dA":3.86,"dI":0.0004,"alt":959,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101136","name":"STARBURST-1","cat":8,"owner":"US","regime":"LEO","kind":"plane change","from":"2026-12-15T14:54:33.635Z","to":"2026-12-16T11:48:07.608Z","dv":3.01,"dA":0.15,"dI":0.0021,"alt":590,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51746","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.95,"dA":0.09,"alt":391,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101564","name":"RASSVET-3 39","cat":8,"owner":"CIS","regime":"LEO","kind":"orbit raise","from":"2026-12-16T02:38:33.550Z","to":"2026-12-16T16:16:01.324Z","dv":2.95,"dA":5.11,"dI":0.0019,"alt":311,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101165","cat":1,"kind":"orbit raise","from":"2026-12-16T06:28:51.218Z","to":"2026-12-16T23:19:37.134Z","dv":2.86,"dA":5.01,"alt":366,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"35873","name":"NIMIQ 5","cat":7,"owner":"CA","regime":"GEO","kind":"station-keeping (north-south)","from":"2026-12-16T03:59:38.783Z","to":"2026-12-16T20:32:04.589Z","dv":2.85,"dA":-0.09,"dI":0.0269,"alt":35788,"mega":false,"routine":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100113","cat":1,"kind":"orbit raise","from":"2026-12-16T07:47:21.387Z","to":"2026-12-16T22:00:01.999Z","dv":2.85,"dA":5.05,"alt":416,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53423","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.84,"dA":0.22,"alt":386,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"50834","cat":1,"kind":"combined","from":"2026-12-16T11:17:15.468Z","to":"2026-12-16T22:00:01.999Z","dv":2.81,"dA":-2.88,"alt":395,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101569","name":"RASSVET-3 44","cat":8,"owner":"CIS","regime":"LEO","kind":"orbit raise","from":"2026-12-16T02:39:14.712Z","to":"2026-12-16T17:49:05.288Z","dv":2.75,"dA":4.78,"dI":0.0005,"alt":319,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53183","cat":1,"kind":"orbit raise","from":"2026-12-15T04:08:47.871Z","to":"2026-12-17T00:58:35.329Z","dv":2.7,"dA":4.62,"alt":258,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"69811","cat":4,"kind":"orbit lower","from":"2026-12-16T03:32:29.014Z","to":"2026-12-16T17:44:47.989Z","dv":2.63,"dA":-5.38,"alt":1079,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52371","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.57,"dA":0.25,"alt":389,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101115","name":"LEO EXPRESS 4","cat":8,"owner":"US","regime":"LEO","kind":"plane change","from":"2026-12-15T12:30:08.876Z","to":"2026-12-16T12:17:02.566Z","dv":2.55,"dA":0.14,"dI":0.0185,"alt":527,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101572","name":"RASSVET-3 47","cat":8,"owner":"CIS","regime":"LEO","kind":"orbit raise","from":"2026-12-15T23:39:43.078Z","to":"2026-12-16T17:52:08.403Z","dv":2.54,"dA":4.41,"dI":0,"alt":321,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53249","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.52,"dA":0.35,"alt":393,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"50814","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.51,"dA":0.11,"alt":388,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53424","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.5,"dA":0.16,"alt":392,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57850","cat":1,"kind":"combined","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.46,"dA":0.51,"alt":373,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53548","cat":1,"kind":"combined","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.44,"dA":-0.49,"alt":460,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62099","cat":1,"kind":"combined","from":"2026-12-15T11:24:56.924Z","to":"2026-12-16T17:54:18.871Z","dv":2.42,"dA":1.23,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51462","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.35,"dA":0.28,"alt":393,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101424","cat":4,"kind":"orbit raise","from":"2026-12-15T14:24:54.331Z","to":"2026-12-16T13:41:38.078Z","dv":2.35,"dA":4.83,"alt":1114,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"38342","name":"NIMIQ 6","cat":7,"owner":"CA","regime":"GEO","kind":"station-keeping (north-south)","from":"2026-12-16T05:03:09.949Z","to":"2026-12-16T20:51:52.744Z","dv":2.33,"dA":0.33,"dI":0.0304,"alt":35788,"mega":false,"routine":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52289","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.31,"dA":0.25,"alt":390,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60722","cat":1,"kind":"orbit lower","from":"2026-12-15T22:12:58.248Z","to":"2026-12-16T22:39:11.472Z","dv":2.31,"dA":-4.04,"alt":356,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101626","cat":2,"kind":"orbit lower","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.3,"dA":-4.25,"alt":599,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52599","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.29,"dA":0.2,"alt":387,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"68355","name":"CENTISPACE-2 S6","cat":8,"owner":"PRC","regime":"LEO","kind":"combined","from":"2026-12-12T23:39:34.784Z","to":"2026-12-16T19:41:14.749Z","dv":2.29,"dA":2.89,"dI":0.0001,"alt":959,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101562","name":"RASSVET-3 37","cat":8,"owner":"CIS","regime":"LEO","kind":"orbit raise","from":"2026-12-16T02:50:35.802Z","to":"2026-12-16T16:30:26.220Z","dv":2.29,"dA":3.97,"dI":0.0002,"alt":323,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"69815","cat":4,"kind":"orbit raise","from":"2026-12-15T15:13:20.596Z","to":"2026-12-16T23:12:54.248Z","dv":2.27,"dA":4.61,"alt":1066,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"38779","name":"GSAT-10","cat":5,"owner":"IND","regime":"GEO","kind":"station-keeping (north-south)","from":"2026-12-16T06:54:34.255Z","to":"2026-12-16T23:01:27.979Z","dv":2.24,"dA":-0.14,"dI":0.0416,"alt":35788,"mega":false,"routine":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"69909","name":"KITA-36","cat":8,"owner":"JPN","regime":"LEO","kind":"plane change","from":"2026-12-16T04:50:56.193Z","to":"2026-12-16T16:07:02.129Z","dv":2.22,"dA":0.29,"dI":-0.0128,"alt":589,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62270","cat":1,"kind":"combined","from":"2026-12-16T11:07:08.135Z","to":"2026-12-16T20:15:57.066Z","dv":2.21,"dA":0.74,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"50808","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.2,"dA":0.18,"alt":393,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"54783","cat":1,"kind":"combined","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.2,"dA":0.63,"alt":387,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57710","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.2,"dA":0.38,"alt":399,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49753","cat":1,"kind":"combined","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":2.19,"dA":0.52,"alt":386,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52630","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.18,"dA":0.41,"alt":386,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49147","cat":1,"kind":"combined","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":2.16,"dA":0.75,"alt":385,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"61247","cat":1,"kind":"orbit lower","from":"2026-12-15T15:02:41.053Z","to":"2026-12-16T20:03:38.113Z","dv":2.16,"dA":-3.79,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63011","cat":1,"kind":"combined","from":"2026-12-16T06:00:29.941Z","to":"2026-12-16T21:15:11.368Z","dv":2.14,"dA":0.6,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101239","cat":1,"kind":"orbit raise","from":"2026-12-16T06:17:27.066Z","to":"2026-12-16T21:36:18.686Z","dv":2.14,"dA":3.75,"alt":365,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51472","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.13,"dA":0.26,"alt":387,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52635","cat":1,"kind":"combined","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.09,"dA":0.55,"alt":395,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52675","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.08,"dA":0.23,"alt":393,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51738","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.07,"dA":0.1,"alt":394,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52359","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.05,"dA":-0.05,"alt":394,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101378","cat":1,"kind":"orbit raise","from":"2026-12-15T05:47:38.461Z","to":"2026-12-16T05:38:28.271Z","dv":2.04,"dA":3.5,"alt":259,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52855","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.02,"dA":0.36,"alt":402,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62229","cat":1,"kind":"orbit lower","from":"2026-12-15T17:32:34.123Z","to":"2026-12-16T22:00:01.999Z","dv":2.02,"dA":-3.53,"alt":356,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52333","cat":1,"kind":"combined","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":2.01,"dA":0.45,"alt":389,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100143","name":"2026-170A","cat":8,"owner":"PRC","regime":"LEO","kind":"orbit raise","from":"2026-12-15T22:18:48.886Z","to":"2026-12-16T19:12:25.414Z","dv":1.99,"dA":3.66,"dI":-0.0011,"alt":583,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53034","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":1.97,"dA":0.02,"alt":390,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100106","cat":1,"kind":"plane change","from":"2026-12-16T01:38:31.462Z","to":"2026-12-16T14:02:37.827Z","dv":1.95,"dA":0.21,"alt":416,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53704","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":1.93,"dA":-0.04,"alt":399,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101567","name":"RASSVET-3 42","cat":8,"owner":"CIS","regime":"LEO","kind":"orbit raise","from":"2026-12-16T04:08:43.554Z","to":"2026-12-16T16:15:10.834Z","dv":1.93,"dA":3.34,"dI":-0.0013,"alt":309,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60907","cat":1,"kind":"orbit lower","from":"2026-12-15T22:18:15.688Z","to":"2026-12-16T21:13:09.748Z","dv":1.91,"dA":-3.35,"alt":356,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"69817","cat":4,"kind":"orbit lower","from":"2026-12-16T02:47:44.017Z","to":"2026-12-16T16:45:37.881Z","dv":1.91,"dA":-3.84,"alt":993,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49428","cat":1,"kind":"plane change","from":"2026-12-16T03:04:18.890Z","to":"2026-12-16T09:23:10.834Z","dv":1.87,"dA":-0.01,"alt":508,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"67844","cat":1,"kind":"plane change","from":"2026-12-16T08:03:08.140Z","to":"2026-12-16T09:37:17.512Z","dv":1.86,"dA":0,"alt":485,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49766","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":1.85,"dA":-0.27,"alt":388,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101632","cat":2,"kind":"orbit lower","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":1.85,"dA":-3.42,"alt":599,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"61253","cat":1,"kind":"orbit lower","from":"2026-12-16T01:02:14.029Z","to":"2026-12-16T20:53:43.988Z","dv":1.84,"dA":-3.23,"alt":356,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"67840","cat":1,"kind":"plane change","from":"2026-12-16T01:07:38.204Z","to":"2026-12-16T10:32:35.175Z","dv":1.84,"dA":0.11,"alt":485,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53592","cat":1,"kind":"combined","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":1.83,"dA":0.47,"alt":382,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60389","cat":4,"kind":"orbit lower","from":"2026-12-15T18:57:03.892Z","to":"2026-12-16T17:35:19.419Z","dv":1.82,"dA":-3.63,"alt":967,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53004","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":1.81,"dA":0.29,"alt":389,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100089","name":"RASSVET-3 23","cat":8,"owner":"CIS","regime":"LEO","kind":"orbit raise","from":"2026-12-15T21:03:41.794Z","to":"2026-12-16T20:38:13.177Z","dv":1.81,"dA":3.26,"dI":0.0006,"alt":480,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"54173","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":1.78,"dA":0.32,"alt":388,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"55041","name":"SKYKRAFT-1","cat":8,"owner":"AUS","regime":"LEO","kind":"orbit lower","from":"2026-12-16T18:42:29.784Z","to":"2026-12-17T02:02:36.153Z","dv":1.76,"dA":-2.94,"dI":-0.0011,"alt":165,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"50836","cat":1,"kind":"combined","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":1.74,"dA":0.6,"alt":392,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"66862","cat":1,"kind":"plane change","from":"2026-12-15T07:34:31.564Z","to":"2026-12-16T14:57:40.021Z","dv":1.74,"dA":0.03,"alt":485,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101675","cat":4,"kind":"combined","from":"2026-12-15T20:39:56.703Z","to":"2026-12-16T20:47:39.462Z","dv":1.74,"dA":1.14,"alt":922,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52835","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":1.73,"dA":0.12,"alt":400,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"65404","cat":1,"kind":"plane change","from":"2026-12-16T04:51:44.358Z","to":"2026-12-16T07:59:20.241Z","dv":1.72,"dA":0.03,"alt":463,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"35755","name":"JCSAT-12 (JCSAT-RA)","cat":7,"owner":"JPN","regime":"GEO","kind":"station-keeping (north-south)","from":"2026-12-16T03:26:21.531Z","to":"2026-12-16T23:22:41.651Z","dv":1.69,"dA":-0.85,"dI":-0.0248,"alt":35788,"mega":false,"routine":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"54103","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":1.69,"dA":0.21,"alt":397,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53985","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":1.68,"dA":0.38,"alt":388,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"67355","cat":1,"kind":"plane change","from":"2026-12-16T06:26:55.260Z","to":"2026-12-16T08:01:04.408Z","dv":1.68,"dA":-0.01,"alt":485,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62092","cat":1,"kind":"combined","from":"2026-12-16T11:18:07.431Z","to":"2026-12-16T18:55:28.174Z","dv":1.67,"dA":0.8,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"69473","name":"DTC TEST OBJECT B","cat":8,"owner":"PRC","regime":"LEO","kind":"orbit raise","from":"2026-12-15T18:49:20.419Z","to":"2026-12-16T19:29:29.421Z","dv":1.67,"dA":2.95,"dI":0.0003,"alt":401,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"66571","cat":1,"kind":"plane change","from":"2026-12-15T23:19:14.222Z","to":"2026-12-16T13:26:38.354Z","dv":1.66,"dA":0,"alt":485,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"69150","cat":1,"kind":"plane change","from":"2026-12-16T02:59:56.950Z","to":"2026-12-16T09:15:07.793Z","dv":1.64,"dA":0.12,"alt":463,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101563","name":"RASSVET-3 38","cat":8,"owner":"CIS","regime":"LEO","kind":"orbit raise","from":"2026-12-16T05:49:05.619Z","to":"2026-12-16T16:26:57.667Z","dv":1.64,"dA":2.86,"dI":0.0005,"alt":324,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63030","cat":1,"kind":"plane change","from":"2026-12-16T03:38:36.999Z","to":"2026-12-16T09:53:48.116Z","dv":1.63,"dA":0.1,"alt":463,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101016","cat":1,"kind":"combined","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":1.63,"dA":-0.82,"alt":473,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"67325","cat":1,"kind":"plane change","from":"2026-12-15T13:06:23.549Z","to":"2026-12-16T14:12:54.116Z","dv":1.62,"dA":0.08,"alt":485,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100102","cat":1,"kind":"orbit raise","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":1.62,"dA":2.88,"alt":419,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"50191","cat":1,"kind":"plane change","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":1.6,"dA":0.23,"alt":390,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"67003","cat":1,"kind":"plane change","from":"2026-12-15T17:33:27.952Z","to":"2026-12-16T15:31:08.073Z","dv":1.6,"dA":0.16,"alt":472,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101466","cat":3,"kind":"orbit raise","from":"2026-12-15T20:22:14.464Z","to":"2026-12-16T11:57:57.137Z","dv":1.6,"dA":2.86,"alt":457,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101670","cat":4,"kind":"combined","from":"2026-12-15T20:40:10.448Z","to":"2026-12-16T22:30:08.804Z","dv":1.6,"dA":-0.5,"alt":921,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"36516","name":"SES-1","cat":7,"owner":"SES","regime":"GEO","kind":"station-keeping (north-south)","from":"2026-12-16T07:45:06.818Z","to":"2026-12-16T20:23:50.379Z","dv":1.59,"dA":0.19,"dI":0.0234,"alt":35788,"mega":false,"routine":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"42984","name":"KOREASAT 5A","cat":7,"owner":"SKOR","regime":"GEO","kind":"station-keeping (north-south)","from":"2026-12-16T05:26:52.391Z","to":"2026-12-16T22:44:18.524Z","dv":1.59,"dA":0.13,"dI":0.0096,"alt":35788,"mega":false,"routine":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101236","cat":1,"kind":"orbit raise","from":"2026-12-16T07:35:48.485Z","to":"2026-12-16T22:00:01.999Z","dv":1.57,"dA":2.78,"alt":394,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60414","cat":1,"kind":"orbit lower","from":"2026-12-16T01:35:13.808Z","to":"2026-12-16T21:55:00.966Z","dv":1.55,"dA":-2.78,"alt":468,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62101","cat":1,"kind":"plane change","from":"2026-12-16T05:46:26.882Z","to":"2026-12-16T13:37:13.934Z","dv":1.55,"dA":0.03,"alt":485,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100629","cat":1,"kind":"plane change","from":"2026-12-16T02:00:29.188Z","to":"2026-12-16T11:25:12.228Z","dv":1.55,"dA":0.05,"alt":472,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60918","cat":1,"kind":"plane change","from":"2026-12-16T04:15:53.363Z","to":"2026-12-16T10:31:04.546Z","dv":1.53,"dA":0.09,"alt":463,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101672","cat":4,"kind":"plane change","from":"2026-12-15T20:40:18.987Z","to":"2026-12-16T22:30:32.151Z","dv":1.52,"dA":-0.31,"alt":921,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60307","cat":1,"kind":"orbit lower","from":"2026-12-16T00:37:28.467Z","to":"2026-12-16T20:27:58.793Z","dv":1.46,"dA":-2.55,"alt":357,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"55786","cat":1,"kind":"orbit lower","from":"2026-12-16T05:43:25.500Z","to":"2026-12-17T00:00:02.000Z","dv":1.44,"dA":-2.43,"alt":192,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60302","cat":1,"kind":"orbit lower","from":"2026-12-16T01:19:02.979Z","to":"2026-12-16T22:00:01.999Z","dv":1.35,"dA":-2.37,"alt":356,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"43432","name":"COSMOS 2526","cat":7,"owner":"CIS","regime":"GEO","kind":"station-keeping (north-south)","from":"2026-12-16T16:21:24.988Z","to":"2026-12-16T19:21:45.249Z","dv":1.33,"dA":-0.06,"dI":-0.0116,"alt":35788,"mega":false,"routine":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64240","cat":1,"kind":"orbit raise","from":"2026-12-15T07:28:11.312Z","to":"2026-12-16T21:34:53.472Z","dv":1.33,"dA":2.33,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100862","cat":1,"kind":"orbit raise","from":"2026-12-15T02:33:43.399Z","to":"2026-12-16T15:04:12.363Z","dv":1.31,"dA":2.29,"alt":350,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"40272","name":"ARSAT 1","cat":7,"owner":"ARGN","regime":"GEO","kind":"station-keeping (north-south)","from":"2026-12-16T03:59:38.783Z","to":"2026-12-16T20:32:19.565Z","dv":1.3,"dA":0.08,"dI":0.0149,"alt":35788,"mega":false,"routine":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"44499","name":"GLOBAL-4","cat":8,"owner":"US","regime":"LEO","kind":"orbit lower","from":"2026-12-16T02:41:23.968Z","to":"2026-12-16T20:22:32.391Z","dv":1.3,"dA":-2.2,"dI":-0.0013,"alt":198,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"38740","name":"INTELSAT 20 (IS-20)","cat":7,"owner":"ITSO","regime":"GEO","kind":"station-keeping (north-south)","from":"2026-12-16T09:13:58.429Z","to":"2026-12-16T23:27:28.140Z","dv":1.28,"dA":-0.44,"dI":0.0224,"alt":35788,"mega":false,"routine":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101172","cat":1,"kind":"orbit raise","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":1.27,"dA":2.23,"alt":377,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"48672","cat":1,"kind":"orbit lower","from":"2026-12-16T06:44:46.675Z","to":"2026-12-16T22:09:15.329Z","dv":1.25,"dA":-2.2,"alt":397,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101553","name":"TIANGANG-01 OBJECT C","cat":8,"owner":"PRC","regime":"LEO","kind":"orbit raise","from":"2026-12-15T16:10:23.461Z","to":"2026-12-16T20:49:26.780Z","dv":1.25,"dA":2.57,"dI":-0.0003,"alt":1103,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101232","cat":1,"kind":"orbit raise","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":1.24,"dA":2.19,"alt":374,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52105","cat":1,"kind":"orbit raise","from":"2026-12-16T02:41:05.131Z","to":"2026-12-17T00:00:02.000Z","dv":1.2,"dA":2.06,"alt":262,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63016","cat":1,"kind":"orbit raise","from":"2026-12-15T05:44:39.365Z","to":"2026-12-16T21:22:50.212Z","dv":1.2,"dA":2.1,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"61542","cat":1,"kind":"orbit lower","from":"2026-12-16T05:37:17.841Z","to":"2026-12-16T22:25:20.511Z","dv":1.19,"dA":-2.09,"alt":357,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62275","cat":1,"kind":"orbit raise","from":"2026-12-15T16:11:33.358Z","to":"2026-12-16T21:09:27.077Z","dv":1.19,"dA":2.09,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101617","cat":2,"kind":"orbit raise","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":1.18,"dA":2.18,"alt":598,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49166","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":1.17,"dA":-2.1,"alt":457,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100876","cat":1,"kind":"orbit raise","from":"2026-12-15T12:00:03.706Z","to":"2026-12-16T15:22:55.285Z","dv":1.17,"dA":2.04,"alt":350,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"41747","name":"INTELSAT 36 (IS-36)","cat":7,"owner":"ITSO","regime":"GEO","kind":"GEO relocation (drift west)","from":"2026-12-15T10:59:42.711Z","to":"2026-12-16T22:53:40.668Z","dv":1.15,"dA":31.6,"dI":-0.0122,"alt":35829,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49143","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":1.11,"dA":-1.99,"alt":452,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52132","cat":1,"kind":"orbit raise","from":"2026-12-16T18:12:28.958Z","to":"2026-12-17T00:00:02.000Z","dv":1.09,"dA":1.86,"alt":255,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"37207","name":"BSAT-3B","cat":7,"owner":"JPN","regime":"GEO","kind":"station-keeping (north-south)","from":"2026-12-16T05:47:37.759Z","to":"2026-12-16T23:41:54.817Z","dv":1.07,"dA":0.47,"dI":0.0178,"alt":35788,"mega":false,"routine":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"38331","name":"JCSAT-13","cat":7,"owner":"JPN","regime":"GEO","kind":"station-keeping (north-south)","from":"2026-12-16T03:05:56.221Z","to":"2026-12-16T21:28:06.723Z","dv":1.06,"dA":-0.21,"dI":0.0114,"alt":35787,"mega":false,"routine":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"61205","cat":1,"kind":"orbit lower","from":"2026-12-16T04:33:40.528Z","to":"2026-12-16T22:52:57.576Z","dv":1.06,"dA":-1.86,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"43271","name":"SUPERBIRD-B3","cat":7,"owner":"JPN","regime":"GEO","kind":"station-keeping (north-south)","from":"2026-12-16T01:53:59.049Z","to":"2026-12-16T21:14:01.841Z","dv":1.05,"dA":0.01,"dI":-0.0048,"alt":35788,"mega":false,"routine":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51949","name":"2022-023D","cat":8,"owner":"PRC","regime":"LEO","kind":"orbit raise","from":"2026-12-15T14:54:12.906Z","to":"2026-12-16T14:39:17.365Z","dv":1.05,"dA":1.9,"dI":0.0013,"alt":518,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60409","cat":1,"kind":"orbit lower","from":"2026-12-16T11:46:14.460Z","to":"2026-12-16T22:00:01.999Z","dv":1.04,"dA":-1.82,"alt":356,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101571","name":"RASSVET-3 46","cat":8,"owner":"CIS","regime":"LEO","kind":"orbit raise","from":"2026-12-16T02:44:23.527Z","to":"2026-12-16T17:55:37.755Z","dv":1.04,"dA":1.81,"dI":-0.0016,"alt":324,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"47800","cat":1,"kind":"orbit raise","from":"2026-12-16T14:00:03.000Z","to":"2026-12-17T00:00:02.999Z","dv":1.03,"dA":1.83,"alt":431,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49146","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":1.02,"dA":-1.82,"alt":462,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52567","cat":1,"kind":"orbit lower","from":"2026-12-16T06:35:40.557Z","to":"2026-12-17T00:00:02.000Z","dv":1.02,"dA":-1.75,"alt":259,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53205","cat":1,"kind":"orbit lower","from":"2026-12-16T09:27:50.275Z","to":"2026-12-17T00:00:02.000Z","dv":1,"dA":-1.7,"alt":254,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"67246","name":"FENGYUN 4C","cat":7,"owner":"PRC","regime":"GEO","kind":"station-keeping (north-south)","from":"2026-12-16T07:01:32.740Z","to":"2026-12-16T23:22:41.651Z","dv":1,"dA":-0.41,"dI":0.0072,"alt":35787,"mega":false,"routine":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"40425","name":"EUTELSAT 115 WEST B","cat":7,"owner":"EUTE","regime":"GEO","kind":"station-keeping (north-south)","from":"2026-12-16T08:48:16.670Z","to":"2026-12-16T20:59:19.869Z","dv":0.99,"dA":-0.53,"dI":0.0183,"alt":35787,"mega":false,"routine":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101630","cat":2,"kind":"orbit raise","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.99,"dA":1.82,"alt":598,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"42950","name":"INTELSAT 37E (IS-37E)","cat":7,"owner":"ITSO","regime":"GEO","kind":"station-keeping (north-south)","from":"2026-12-16T08:49:15.796Z","to":"2026-12-16T21:17:08.612Z","dv":0.98,"dA":-1.01,"dI":-0.0151,"alt":35787,"mega":false,"routine":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"48325","cat":1,"kind":"orbit raise","from":"2026-12-16T14:00:03.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.97,"dA":1.73,"alt":426,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100857","cat":1,"kind":"orbit raise","from":"2026-12-15T12:41:24.466Z","to":"2026-12-16T22:00:01.999Z","dv":0.97,"dA":1.7,"alt":350,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64103","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.96,"dA":-1.73,"alt":464,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64324","cat":1,"kind":"orbit raise","from":"2026-12-14T20:21:11.344Z","to":"2026-12-16T19:36:41.586Z","dv":0.96,"dA":1.67,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100859","cat":1,"kind":"orbit raise","from":"2026-12-15T11:20:31.185Z","to":"2026-12-16T14:43:22.218Z","dv":0.96,"dA":1.67,"alt":350,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"59714","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:13.658Z","to":"2026-12-16T22:00:01.999Z","dv":0.95,"dA":-1.67,"alt":356,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60404","cat":1,"kind":"orbit lower","from":"2026-12-16T12:28:13.313Z","to":"2026-12-16T22:00:01.999Z","dv":0.95,"dA":-1.67,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101183","cat":1,"kind":"orbit raise","from":"2026-12-16T07:05:51.532Z","to":"2026-12-16T22:24:23.729Z","dv":0.95,"dA":1.67,"alt":363,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"59950","cat":1,"kind":"orbit lower","from":"2026-12-16T08:37:35.546Z","to":"2026-12-16T22:00:01.999Z","dv":0.94,"dA":-1.65,"alt":356,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60296","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.94,"dA":-1.69,"alt":464,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62278","cat":1,"kind":"orbit raise","from":"2026-12-15T12:45:41.079Z","to":"2026-12-16T22:17:59.412Z","dv":0.94,"dA":1.64,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"32951","name":"GALAXY 18 (G-18)","cat":7,"owner":"US","regime":"GEO","kind":"station-keeping (north-south)","from":"2026-12-16T10:13:38.694Z","to":"2026-12-16T21:02:44.087Z","dv":0.93,"dA":0,"dI":-0.0147,"alt":35787,"mega":false,"routine":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"43632","name":"AZERSPACE 2 (IS-38)","cat":7,"owner":"AZER","regime":"GEO","kind":"station-keeping (north-south)","from":"2026-12-16T08:29:08.511Z","to":"2026-12-16T21:40:31.889Z","dv":0.93,"dA":0.02,"dI":0.0174,"alt":35788,"mega":false,"routine":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100872","cat":1,"kind":"orbit raise","from":"2026-12-15T12:55:57.917Z","to":"2026-12-16T14:47:33.437Z","dv":0.93,"dA":1.63,"alt":350,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"37606","name":"ST-2","cat":7,"owner":"STCT","regime":"GEO","kind":"station-keeping (north-south)","from":"2026-12-16T09:19:27.903Z","to":"2026-12-16T22:55:08.522Z","dv":0.92,"dA":-0.01,"dI":0.0133,"alt":35788,"mega":false,"routine":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60185","cat":1,"kind":"orbit lower","from":"2026-12-16T02:06:06.163Z","to":"2026-12-16T22:00:01.999Z","dv":0.92,"dA":-1.62,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64317","cat":1,"kind":"orbit raise","from":"2026-12-15T10:50:14.753Z","to":"2026-12-16T20:22:33.276Z","dv":0.92,"dA":1.61,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60730","cat":1,"kind":"orbit raise","from":"2026-12-15T16:41:24.238Z","to":"2026-12-16T21:43:24.298Z","dv":0.91,"dA":1.6,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101231","cat":1,"kind":"orbit lower","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.91,"dA":-1.61,"alt":391,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60379","cat":4,"kind":"orbit lower","from":"2026-12-16T11:01:20.665Z","to":"2026-12-16T18:01:28.337Z","dv":0.9,"dA":-1.8,"alt":989,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62470","cat":1,"kind":"orbit raise","from":"2026-12-15T15:55:44.308Z","to":"2026-12-16T22:25:06.829Z","dv":0.9,"dA":1.57,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100111","cat":1,"kind":"orbit lower","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.9,"dA":-1.59,"alt":415,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60932","cat":1,"kind":"orbit lower","from":"2026-12-16T03:46:37.270Z","to":"2026-12-16T09:52:51.729Z","dv":0.89,"dA":-1.56,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"40146","name":"OPTUS 10","cat":7,"owner":"AUS","regime":"GEO","kind":"station-keeping (north-south)","from":"2026-12-16T10:04:38.945Z","to":"2026-12-16T22:34:56.334Z","dv":0.88,"dA":-0.05,"dI":-0.0104,"alt":35788,"mega":false,"routine":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53598","cat":1,"kind":"orbit raise","from":"2026-12-16T11:35:45.692Z","to":"2026-12-17T00:00:02.000Z","dv":0.88,"dA":1.5,"alt":264,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"55653","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.88,"dA":-1.58,"alt":461,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53552","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.85,"dA":-1.52,"alt":464,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62599","cat":1,"kind":"orbit raise","from":"2026-12-16T01:04:04.321Z","to":"2026-12-16T20:53:10.051Z","dv":0.85,"dA":1.49,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63137","cat":1,"kind":"orbit raise","from":"2026-12-16T01:28:23.447Z","to":"2026-12-16T22:48:58.291Z","dv":0.85,"dA":1.49,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64244","cat":1,"kind":"orbit raise","from":"2026-12-15T07:58:45.679Z","to":"2026-12-16T22:05:27.764Z","dv":0.85,"dA":1.48,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"48639","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.83,"dA":1.47,"alt":399,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53928","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.82,"dA":-1.47,"alt":475,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"55297","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.82,"dA":-1.47,"alt":477,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62517","cat":1,"kind":"orbit raise","from":"2026-12-15T13:43:19.510Z","to":"2026-12-16T21:44:09.489Z","dv":0.82,"dA":1.44,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62890","cat":1,"kind":"orbit raise","from":"2026-12-16T04:39:58.460Z","to":"2026-12-16T19:54:39.933Z","dv":0.81,"dA":1.42,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53031","cat":1,"kind":"orbit lower","from":"2026-12-16T02:43:54.194Z","to":"2026-12-17T00:00:02.000Z","dv":0.8,"dA":-1.37,"alt":257,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53848","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.8,"dA":-1.46,"alt":520,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"55469","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.8,"dA":1.42,"alt":421,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"66175","name":"GAOFEN-14 02","cat":8,"owner":"PRC","regime":"LEO","kind":"orbit raise","from":"2026-12-15T17:42:12.991Z","to":"2026-12-16T20:28:27.179Z","dv":0.8,"dA":1.44,"dI":0.0003,"alt":487,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62230","cat":1,"kind":"orbit lower","from":"2026-12-16T00:00:02.999Z","to":"2026-12-16T23:23:36.560Z","dv":0.79,"dA":-1.38,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62416","cat":1,"kind":"orbit raise","from":"2026-12-16T01:32:29.590Z","to":"2026-12-16T21:21:34.599Z","dv":0.79,"dA":1.38,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52637","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.78,"dA":1.37,"alt":403,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"68548","cat":1,"kind":"orbit lower","from":"2026-12-15T22:14:23.024Z","to":"2026-12-16T21:41:20.569Z","dv":0.78,"dA":-1.4,"alt":463,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101241","cat":1,"kind":"orbit raise","from":"2026-12-16T06:40:24.987Z","to":"2026-12-16T12:47:56.259Z","dv":0.78,"dA":1.37,"alt":363,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"47896","cat":1,"kind":"orbit lower","from":"2026-12-16T11:32:09.081Z","to":"2026-12-17T00:00:02.999Z","dv":0.77,"dA":-1.36,"alt":426,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"54052","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.77,"dA":-1.4,"alt":521,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"56770","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.77,"dA":1.36,"alt":402,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63554","cat":1,"kind":"orbit raise","from":"2026-12-16T03:07:22.332Z","to":"2026-12-16T22:56:29.112Z","dv":0.77,"dA":1.35,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100871","cat":1,"kind":"orbit raise","from":"2026-12-15T17:23:32.301Z","to":"2026-12-16T14:41:19.196Z","dv":0.77,"dA":1.34,"alt":350,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"55355","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.76,"dA":1.35,"alt":417,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52138","cat":1,"kind":"orbit lower","from":"2026-12-16T01:40:54.653Z","to":"2026-12-16T22:00:33.440Z","dv":0.74,"dA":-1.33,"alt":464,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52836","cat":1,"kind":"orbit raise","from":"2026-12-15T21:48:59.255Z","to":"2026-12-17T00:00:02.000Z","dv":0.74,"dA":1.26,"alt":262,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53280","cat":1,"kind":"orbit lower","from":"2026-12-16T04:40:35.929Z","to":"2026-12-16T21:20:09.043Z","dv":0.74,"dA":-1.28,"alt":320,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53553","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.73,"dA":-1.31,"alt":464,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"56808","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.73,"dA":-1.33,"alt":513,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62061","cat":1,"kind":"orbit lower","from":"2026-12-16T00:00:02.999Z","to":"2026-12-16T16:24:21.520Z","dv":0.73,"dA":-1.28,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62882","cat":1,"kind":"orbit raise","from":"2026-12-16T04:32:19.578Z","to":"2026-12-16T19:47:01.313Z","dv":0.73,"dA":1.27,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100858","cat":1,"kind":"orbit raise","from":"2026-12-15T15:47:50.990Z","to":"2026-12-16T19:10:43.500Z","dv":0.73,"dA":1.28,"alt":349,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53979","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.72,"dA":1.27,"alt":403,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60731","cat":1,"kind":"orbit raise","from":"2026-12-15T18:06:01.527Z","to":"2026-12-16T20:04:39.256Z","dv":0.72,"dA":1.26,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101616","cat":2,"kind":"orbit raise","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.72,"dA":1.34,"alt":597,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62094","cat":1,"kind":"orbit raise","from":"2026-12-15T12:03:10.245Z","to":"2026-12-16T21:35:28.323Z","dv":0.71,"dA":1.24,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62421","cat":1,"kind":"orbit raise","from":"2026-12-16T04:12:45.148Z","to":"2026-12-16T19:27:26.329Z","dv":0.71,"dA":1.25,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100782","name":"2026-220C","cat":8,"owner":"PRC","regime":"LEO","kind":"orbit lower","from":"2026-12-15T20:41:19.269Z","to":"2026-12-16T23:17:18.384Z","dv":0.71,"dA":-1.26,"dI":-0.0008,"alt":458,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100864","cat":1,"kind":"orbit raise","from":"2026-12-15T13:27:10.400Z","to":"2026-12-16T15:18:45.681Z","dv":0.71,"dA":1.25,"alt":350,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"55284","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.7,"dA":1.23,"alt":388,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"58105","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.7,"dA":1.22,"alt":336,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63034","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.7,"dA":-1.25,"alt":464,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49455","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.69,"dA":1.2,"alt":365,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57144","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.69,"dA":1.22,"alt":419,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63115","cat":1,"kind":"orbit raise","from":"2026-12-16T00:45:51.564Z","to":"2026-12-16T22:06:25.366Z","dv":0.69,"dA":1.21,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57059","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.68,"dA":1.21,"alt":403,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62089","cat":1,"kind":"orbit raise","from":"2026-12-15T13:49:55.675Z","to":"2026-12-16T20:19:17.290Z","dv":0.68,"dA":1.18,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64323","cat":1,"kind":"orbit raise","from":"2026-12-15T18:57:55.313Z","to":"2026-12-16T19:21:25.550Z","dv":0.68,"dA":1.2,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49425","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.67,"dA":1.18,"alt":369,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57339","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.67,"dA":1.18,"alt":415,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57811","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.67,"dA":1.2,"alt":416,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62598","cat":1,"kind":"orbit raise","from":"2026-12-16T01:27:00.566Z","to":"2026-12-16T16:41:41.763Z","dv":0.67,"dA":1.18,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100121","cat":1,"kind":"orbit raise","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.67,"dA":1.19,"alt":417,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49181","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.66,"dA":1.17,"alt":394,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"56171","name":"BB 1","cat":8,"owner":"US","regime":"LEO","kind":"orbit lower","from":"2026-12-16T05:02:00.866Z","to":"2026-12-16T19:38:05.768Z","dv":0.66,"dA":-1.22,"dI":0.0043,"alt":625,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62274","cat":1,"kind":"orbit raise","from":"2026-12-15T12:30:24.495Z","to":"2026-12-16T22:02:42.054Z","dv":0.66,"dA":1.16,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62762","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.66,"dA":-1.19,"alt":464,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62884","cat":1,"kind":"orbit raise","from":"2026-12-16T04:47:37.002Z","to":"2026-12-16T20:02:18.621Z","dv":0.66,"dA":1.15,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49178","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.65,"dA":1.14,"alt":398,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100123","cat":1,"kind":"orbit raise","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:28:58.103Z","dv":0.65,"dA":1.16,"alt":418,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62276","cat":1,"kind":"orbit raise","from":"2026-12-15T11:59:49.613Z","to":"2026-12-16T21:32:08.156Z","dv":0.64,"dA":1.12,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101237","cat":1,"kind":"orbit raise","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.64,"dA":1.12,"alt":391,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101640","name":"YAOGAN-56 25","cat":8,"owner":"PRC","regime":"LEO","kind":"orbit lower","from":"2026-12-15T11:55:07.695Z","to":"2026-12-16T11:38:21.939Z","dv":0.64,"dA":-1.16,"dI":0.0068,"alt":519,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49457","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.63,"dA":1.11,"alt":382,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51463","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.63,"dA":1.12,"alt":401,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53641","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.63,"dA":1.11,"alt":378,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53903","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.63,"dA":1.11,"alt":406,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52645","cat":1,"kind":"orbit raise","from":"2026-12-16T12:31:29.114Z","to":"2026-12-16T20:00:22.798Z","dv":0.62,"dA":1.06,"alt":266,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62096","cat":1,"kind":"orbit raise","from":"2026-12-16T10:39:54.312Z","to":"2026-12-16T21:20:11.329Z","dv":0.62,"dA":1.09,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101629","cat":2,"kind":"orbit raise","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.62,"dA":1.15,"alt":608,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51975","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.61,"dA":1.07,"alt":389,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"56321","cat":1,"kind":"orbit lower","from":"2026-12-16T11:46:42.649Z","to":"2026-12-16T22:44:29.463Z","dv":0.61,"dA":-1.09,"alt":463,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"56810","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.61,"dA":-1.08,"alt":448,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57740","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.61,"dA":1.07,"alt":398,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62271","cat":1,"kind":"orbit raise","from":"2026-12-15T13:00:58.050Z","to":"2026-12-16T22:33:17.131Z","dv":0.61,"dA":1.07,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62420","cat":1,"kind":"orbit raise","from":"2026-12-16T04:05:06.208Z","to":"2026-12-16T19:19:47.517Z","dv":0.61,"dA":1.07,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62886","cat":1,"kind":"orbit raise","from":"2026-12-16T05:10:18.103Z","to":"2026-12-16T20:24:58.902Z","dv":0.61,"dA":1.07,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63013","cat":1,"kind":"orbit raise","from":"2026-12-16T05:52:51.659Z","to":"2026-12-16T21:07:33.241Z","dv":0.61,"dA":1.06,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64234","cat":1,"kind":"orbit raise","from":"2026-12-16T05:26:57.965Z","to":"2026-12-16T22:13:07.248Z","dv":0.61,"dA":1.06,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100865","cat":1,"kind":"orbit raise","from":"2026-12-15T13:23:00.743Z","to":"2026-12-16T15:14:36.052Z","dv":0.61,"dA":1.06,"alt":350,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"48881","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.6,"dA":1.07,"alt":412,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52668","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.6,"dA":1.06,"alt":397,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"55304","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.6,"dA":-1.07,"alt":474,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"55617","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.6,"dA":1.06,"alt":415,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53046","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.59,"dA":1.05,"alt":381,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53189","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.59,"dA":1.05,"alt":399,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53560","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.59,"dA":1.05,"alt":397,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"55397","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.59,"dA":1.05,"alt":417,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53209","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.58,"dA":1.02,"alt":397,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"55345","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.58,"dA":1.03,"alt":399,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60732","cat":1,"kind":"orbit raise","from":"2026-12-15T19:30:38.759Z","to":"2026-12-16T21:29:16.721Z","dv":0.58,"dA":1.01,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100863","cat":1,"kind":"orbit raise","from":"2026-12-15T11:49:39.686Z","to":"2026-12-16T15:12:31.722Z","dv":0.58,"dA":1.01,"alt":349,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53707","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.57,"dA":1,"alt":395,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"55957","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.57,"dA":-1.01,"alt":451,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60915","cat":1,"kind":"orbit lower","from":"2026-12-16T03:35:28.352Z","to":"2026-12-16T21:54:39.309Z","dv":0.57,"dA":-0.99,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62417","cat":1,"kind":"orbit raise","from":"2026-12-16T03:57:28.008Z","to":"2026-12-16T19:12:09.158Z","dv":0.57,"dA":0.99,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53199","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.56,"dA":0.98,"alt":372,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"56533","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.56,"dA":0.99,"alt":412,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"59180","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.56,"dA":-0.97,"alt":332,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"50166","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.55,"dA":0.96,"alt":369,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52092","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.55,"dA":0.96,"alt":367,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52490","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.55,"dA":0.97,"alt":379,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53853","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.55,"dA":-1,"alt":520,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"54054","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.55,"dA":0.97,"alt":402,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62889","cat":1,"kind":"orbit raise","from":"2026-12-16T05:40:52.336Z","to":"2026-12-16T20:55:33.224Z","dv":0.55,"dA":0.96,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100866","cat":1,"kind":"orbit raise","from":"2026-12-15T12:06:18.273Z","to":"2026-12-16T12:26:37.434Z","dv":0.55,"dA":0.95,"alt":350,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51956","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.54,"dA":0.96,"alt":375,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51988","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.54,"dA":0.96,"alt":389,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53247","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.54,"dA":0.95,"alt":365,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53595","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.54,"dA":0.96,"alt":385,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53914","cat":1,"kind":"orbit lower","from":"2026-12-16T13:02:17.138Z","to":"2026-12-17T00:00:02.000Z","dv":0.54,"dA":-0.91,"alt":201,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"59406","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.54,"dA":-0.94,"alt":345,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101364","cat":1,"kind":"orbit raise","from":"2026-12-15T23:14:17.174Z","to":"2026-12-16T22:03:20.424Z","dv":0.54,"dA":0.94,"alt":349,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49409","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.53,"dA":0.94,"alt":365,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"50193","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.53,"dA":0.92,"alt":378,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51752","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.53,"dA":0.93,"alt":399,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52273","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.53,"dA":0.94,"alt":396,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52641","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.53,"dA":0.93,"alt":385,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52996","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.53,"dA":0.94,"alt":384,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53076","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.53,"dA":0.94,"alt":381,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"54858","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.53,"dA":-0.94,"alt":427,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57076","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.53,"dA":0.94,"alt":405,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57220","cat":1,"kind":"orbit raise","from":"2026-12-16T10:00:01.998Z","to":"2026-12-16T22:00:01.999Z","dv":0.53,"dA":0.94,"alt":400,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62014","cat":1,"kind":"orbit raise","from":"2026-12-16T07:17:46.182Z","to":"2026-12-16T21:02:55.575Z","dv":0.53,"dA":0.93,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62065","cat":1,"kind":"orbit raise","from":"2026-12-15T21:15:14.174Z","to":"2026-12-16T20:09:07.546Z","dv":0.53,"dA":0.93,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100370","name":"HONGHU-03","cat":8,"owner":"PRC","regime":"LEO","kind":"orbit raise","from":"2026-12-15T15:44:19.128Z","to":"2026-12-16T20:08:10.744Z","dv":0.53,"dA":0.96,"dI":-0.0006,"alt":504,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100867","cat":1,"kind":"orbit raise","from":"2026-12-15T17:04:48.745Z","to":"2026-12-16T12:51:19.553Z","dv":0.53,"dA":0.93,"alt":350,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101613","cat":2,"kind":"orbit raise","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.53,"dA":0.98,"alt":597,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101636","cat":2,"kind":"orbit lower","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.53,"dA":-0.99,"alt":604,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49750","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.52,"dA":0.91,"alt":382,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49761","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.52,"dA":0.91,"alt":364,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"50839","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.52,"dA":0.91,"alt":376,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51960","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.52,"dA":0.91,"alt":368,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52844","cat":1,"kind":"orbit lower","from":"2026-12-16T01:17:10.666Z","to":"2026-12-17T00:00:02.000Z","dv":0.52,"dA":-0.89,"alt":265,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62010","cat":1,"kind":"orbit raise","from":"2026-12-15T21:53:32.955Z","to":"2026-12-16T14:42:04.693Z","dv":0.52,"dA":0.91,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63108","cat":1,"kind":"orbit raise","from":"2026-12-16T00:00:15.215Z","to":"2026-12-16T22:52:17.078Z","dv":0.52,"dA":0.91,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63385","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.52,"dA":0.9,"alt":284,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101622","cat":2,"kind":"orbit raise","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.52,"dA":0.95,"alt":600,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49134","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.51,"dA":0.89,"alt":384,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49415","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.51,"dA":0.9,"alt":361,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49735","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.51,"dA":0.89,"alt":377,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49763","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.51,"dA":0.9,"alt":381,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52362","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.51,"dA":0.89,"alt":381,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57640","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.51,"dA":0.91,"alt":409,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"59388","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.51,"dA":0.88,"alt":314,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100855","cat":1,"kind":"orbit raise","from":"2026-12-15T16:27:37.944Z","to":"2026-12-16T12:14:08.498Z","dv":0.51,"dA":0.89,"alt":350,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49433","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.5,"dA":0.87,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49749","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.5,"dA":0.89,"alt":373,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51733","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.5,"dA":0.88,"alt":400,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52310","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.5,"dA":0.87,"alt":362,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"55275","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.5,"dA":0.89,"alt":421,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"56813","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.5,"dA":-0.91,"alt":468,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60721","cat":1,"kind":"orbit raise","from":"2026-12-15T19:16:40.019Z","to":"2026-12-16T18:11:55.576Z","dv":0.5,"dA":0.87,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63017","cat":1,"kind":"orbit raise","from":"2026-12-16T06:23:27.282Z","to":"2026-12-16T21:38:07.357Z","dv":0.5,"dA":0.88,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"65269","name":"COSMOS 2593","cat":8,"owner":"CIS","regime":"LEO","kind":"orbit raise","from":"2026-12-15T02:39:34.420Z","to":"2026-12-16T19:16:47.292Z","dv":0.5,"dA":0.86,"dI":-0.0007,"alt":281,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49427","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.49,"dA":0.86,"alt":356,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52580","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.49,"dA":0.86,"alt":376,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53485","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.49,"dA":0.86,"alt":359,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53487","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.49,"dA":0.84,"alt":280,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53671","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.49,"dA":0.86,"alt":395,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62566","cat":1,"kind":"orbit raise","from":"2026-12-16T02:40:07.819Z","to":"2026-12-16T17:54:49.195Z","dv":0.49,"dA":0.86,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63312","cat":1,"kind":"orbit raise","from":"2026-12-15T10:25:54.292Z","to":"2026-12-16T23:01:09.083Z","dv":0.49,"dA":0.85,"alt":353,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100875","cat":1,"kind":"orbit raise","from":"2026-12-15T12:10:27.777Z","to":"2026-12-16T18:35:52.209Z","dv":0.49,"dA":0.86,"alt":349,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49138","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.48,"dA":0.85,"alt":381,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51469","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.48,"dA":0.84,"alt":365,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51971","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.48,"dA":0.85,"alt":378,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52272","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.48,"dA":0.84,"alt":382,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52287","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.48,"dA":0.84,"alt":396,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53138","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.48,"dA":0.86,"alt":396,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53839","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.48,"dA":-0.87,"alt":510,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"61246","cat":1,"kind":"orbit raise","from":"2026-12-16T08:05:19.872Z","to":"2026-12-16T20:18:48.572Z","dv":0.48,"dA":0.85,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63062","cat":1,"kind":"orbit raise","from":"2026-12-16T09:14:49.835Z","to":"2026-12-16T19:55:06.932Z","dv":0.48,"dA":0.84,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63112","cat":1,"kind":"orbit raise","from":"2026-12-16T00:38:28.294Z","to":"2026-12-16T23:30:31.127Z","dv":0.48,"dA":0.85,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49413","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.47,"dA":0.82,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52309","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.47,"dA":0.83,"alt":375,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52643","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.47,"dA":0.84,"alt":403,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53055","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.47,"dA":0.83,"alt":373,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53847","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.47,"dA":-0.86,"alt":512,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57461","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.47,"dA":0.83,"alt":403,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62058","cat":1,"kind":"orbit raise","from":"2026-12-16T09:36:19.323Z","to":"2026-12-16T18:45:52.915Z","dv":0.47,"dA":0.82,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62993","cat":1,"kind":"orbit raise","from":"2026-12-16T08:09:33.648Z","to":"2026-12-16T22:00:01.999Z","dv":0.47,"dA":0.82,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101163","cat":1,"kind":"orbit raise","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.47,"dA":0.83,"alt":401,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101246","cat":1,"kind":"orbit raise","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.47,"dA":0.83,"alt":394,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"40946","name":"MORELOS 3","cat":7,"owner":"MEX","regime":"GEO","kind":"GEO relocation (drift west)","from":"2026-12-15T19:29:53.674Z","to":"2026-12-16T08:22:10.888Z","dv":0.46,"dA":12.73,"dI":0.0007,"alt":35790,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49437","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.46,"dA":0.8,"alt":356,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51957","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.46,"dA":0.81,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52347","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.46,"dA":0.8,"alt":363,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53661","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.46,"dA":0.82,"alt":370,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60720","cat":1,"kind":"orbit raise","from":"2026-12-15T19:23:43.955Z","to":"2026-12-16T22:54:02.754Z","dv":0.46,"dA":0.8,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60727","cat":1,"kind":"orbit raise","from":"2026-12-15T19:08:20.832Z","to":"2026-12-16T18:00:06.571Z","dv":0.46,"dA":0.8,"alt":348,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63275","cat":1,"kind":"orbit raise","from":"2026-12-16T00:29:13.157Z","to":"2026-12-16T20:18:17.343Z","dv":0.46,"dA":0.81,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63557","cat":1,"kind":"orbit raise","from":"2026-12-16T02:59:44.953Z","to":"2026-12-16T18:14:25.890Z","dv":0.46,"dA":0.81,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100107","cat":1,"kind":"orbit lower","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.46,"dA":-0.81,"alt":416,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101162","cat":1,"kind":"orbit raise","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.46,"dA":0.81,"alt":383,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49744","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.45,"dA":0.8,"alt":373,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"50848","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.45,"dA":0.8,"alt":394,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52552","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.45,"dA":0.8,"alt":379,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53533","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.45,"dA":0.78,"alt":372,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53604","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.45,"dA":0.77,"alt":285,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57310","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.45,"dA":-0.81,"alt":444,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60333","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.45,"dA":0.79,"alt":333,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"61535","cat":1,"kind":"orbit raise","from":"2026-12-16T10:54:06.267Z","to":"2026-12-16T22:00:01.999Z","dv":0.45,"dA":0.79,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64381","cat":1,"kind":"orbit raise","from":"2026-12-15T22:33:41.913Z","to":"2026-12-16T21:25:43.972Z","dv":0.45,"dA":0.79,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101170","cat":1,"kind":"orbit raise","from":"2026-12-16T06:20:26.251Z","to":"2026-12-16T23:10:46.676Z","dv":0.45,"dA":0.79,"alt":362,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101612","cat":2,"kind":"orbit lower","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.45,"dA":-0.83,"alt":597,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101634","cat":2,"kind":"orbit lower","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.45,"dA":-0.83,"alt":598,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"45235","cat":1,"kind":"orbit lower","from":"2026-12-16T10:48:29.039Z","to":"2026-12-16T21:27:19.015Z","dv":0.44,"dA":-0.77,"alt":339,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"47621","cat":1,"kind":"orbit lower","from":"2026-12-16T10:42:25.246Z","to":"2026-12-17T00:00:02.999Z","dv":0.44,"dA":-0.76,"alt":271,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"50197","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.44,"dA":0.77,"alt":401,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52849","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.44,"dA":0.77,"alt":384,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53227","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.44,"dA":0.76,"alt":281,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60729","cat":1,"kind":"orbit raise","from":"2026-12-15T19:51:51.059Z","to":"2026-12-16T21:50:27.463Z","dv":0.44,"dA":0.78,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62415","cat":1,"kind":"orbit raise","from":"2026-12-16T03:34:31.653Z","to":"2026-12-16T18:49:12.927Z","dv":0.44,"dA":0.76,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62562","cat":1,"kind":"orbit raise","from":"2026-12-16T02:32:30.003Z","to":"2026-12-16T17:47:10.741Z","dv":0.44,"dA":0.77,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63060","cat":1,"kind":"orbit raise","from":"2026-12-16T09:25:09.147Z","to":"2026-12-16T18:33:57.740Z","dv":0.44,"dA":0.78,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64371","cat":1,"kind":"orbit raise","from":"2026-12-15T21:48:06.141Z","to":"2026-12-16T14:34:14.772Z","dv":0.44,"dA":0.76,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100873","cat":1,"kind":"orbit lower","from":"2026-12-16T00:00:02.999Z","to":"2026-12-16T22:00:01.999Z","dv":0.44,"dA":-0.78,"alt":349,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"50849","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.43,"dA":0.76,"alt":408,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"58827","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.43,"dA":-0.74,"alt":336,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"61532","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.43,"dA":-0.74,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62227","cat":1,"kind":"orbit raise","from":"2026-12-15T17:39:38.112Z","to":"2026-12-16T19:38:15.983Z","dv":0.43,"dA":0.75,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64373","cat":1,"kind":"orbit raise","from":"2026-12-15T23:34:51.286Z","to":"2026-12-16T20:55:24.849Z","dv":0.43,"dA":0.75,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51962","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.42,"dA":0.73,"alt":345,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52549","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.42,"dA":0.74,"alt":380,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"56463","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.42,"dA":-0.76,"alt":460,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57446","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.42,"dA":0.75,"alt":406,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57851","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.42,"dA":0.74,"alt":377,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63190","cat":1,"kind":"orbit raise","from":"2026-12-15T07:02:28.961Z","to":"2026-12-16T13:31:51.468Z","dv":0.42,"dA":0.74,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49154","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.41,"dA":-0.74,"alt":466,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49164","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.41,"dA":-0.75,"alt":519,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51116","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.41,"dA":0.73,"alt":365,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51959","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.41,"dA":0.71,"alt":366,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53967","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.41,"dA":0.73,"alt":379,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"56844","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.41,"dA":-0.73,"alt":435,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62062","cat":1,"kind":"orbit raise","from":"2026-12-15T20:32:26.096Z","to":"2026-12-16T20:59:23.560Z","dv":0.41,"dA":0.71,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62277","cat":1,"kind":"orbit raise","from":"2026-12-15T12:22:45.094Z","to":"2026-12-16T20:23:36.120Z","dv":0.41,"dA":0.71,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64318","cat":1,"kind":"orbit raise","from":"2026-12-15T10:27:18.993Z","to":"2026-12-16T18:28:10.041Z","dv":0.41,"dA":0.72,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101128","name":"PELICAN-12","cat":8,"owner":"US","regime":"LEO","kind":"orbit lower","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.41,"dA":-0.75,"dI":-0.0004,"alt":569,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101379","cat":1,"kind":"orbit raise","from":"2026-12-16T06:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.41,"dA":0.72,"alt":318,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51136","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.4,"dA":0.71,"alt":359,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52554","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.4,"dA":0.7,"alt":350,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53278","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.4,"dA":0.7,"alt":371,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53838","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.4,"dA":-0.73,"alt":517,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57328","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.4,"dA":0.7,"alt":415,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62473","cat":1,"kind":"orbit raise","from":"2026-12-16T06:55:05.782Z","to":"2026-12-16T22:09:47.538Z","dv":0.4,"dA":0.7,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63063","cat":1,"kind":"orbit raise","from":"2026-12-15T12:01:55.322Z","to":"2026-12-16T18:31:18.051Z","dv":0.4,"dA":0.71,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64233","cat":1,"kind":"orbit raise","from":"2026-12-16T06:27:51.269Z","to":"2026-12-16T21:42:30.950Z","dv":0.4,"dA":0.7,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"66190","cat":1,"kind":"orbit raise","from":"2026-12-16T09:24:46.039Z","to":"2026-12-16T21:55:13.058Z","dv":0.4,"dA":0.72,"alt":463,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100879","cat":1,"kind":"orbit raise","from":"2026-12-15T16:58:49.897Z","to":"2026-12-16T12:45:20.570Z","dv":0.4,"dA":0.7,"alt":350,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101160","cat":1,"kind":"orbit raise","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.4,"dA":0.7,"alt":381,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101176","cat":1,"kind":"orbit raise","from":"2026-12-16T06:26:02.814Z","to":"2026-12-16T23:16:22.722Z","dv":0.4,"dA":0.7,"alt":362,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101638","name":"YAOGAN-56 23","cat":8,"owner":"PRC","regime":"LEO","kind":"orbit raise","from":"2026-12-15T11:55:48.403Z","to":"2026-12-16T11:39:38.253Z","dv":0.4,"dA":0.73,"dI":-0.0044,"alt":521,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52872","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.39,"dA":0.69,"alt":398,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"55662","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.39,"dA":0.68,"alt":378,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"55936","cat":1,"kind":"orbit lower","from":"2026-12-16T09:14:09.313Z","to":"2026-12-16T21:46:42.436Z","dv":0.39,"dA":-0.69,"alt":472,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"61061","cat":1,"kind":"orbit raise","from":"2026-12-16T08:10:24.733Z","to":"2026-12-16T22:00:01.999Z","dv":0.39,"dA":0.68,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"68358","name":"CENTISPACE-2 S9","cat":8,"owner":"PRC","regime":"LEO","kind":"orbit raise","from":"2026-12-12T23:48:54.616Z","to":"2026-12-16T18:09:32.932Z","dv":0.39,"dA":0.78,"dI":0.0001,"alt":961,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100708","cat":4,"kind":"orbit lower","from":"2026-12-15T04:12:48.830Z","to":"2026-12-16T19:18:43.060Z","dv":0.39,"dA":-0.79,"alt":1061,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49159","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.38,"dA":0.67,"alt":398,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49426","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.38,"dA":0.67,"alt":351,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51965","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.38,"dA":0.66,"alt":346,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52491","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.38,"dA":0.67,"alt":398,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53805","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.38,"dA":0.67,"alt":398,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53869","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.38,"dA":0.68,"alt":404,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53978","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.38,"dA":0.68,"alt":408,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"55403","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.38,"dA":-0.69,"alt":464,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57909","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.38,"dA":0.67,"alt":398,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60906","cat":1,"kind":"orbit raise","from":"2026-12-15T22:25:19.517Z","to":"2026-12-16T19:48:54.204Z","dv":0.38,"dA":0.67,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"61688","cat":1,"kind":"orbit raise","from":"2026-12-16T06:08:20.812Z","to":"2026-12-16T21:24:17.083Z","dv":0.38,"dA":0.66,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62008","cat":1,"kind":"orbit raise","from":"2026-12-15T13:46:52.328Z","to":"2026-12-16T21:52:14.404Z","dv":0.38,"dA":0.67,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63550","cat":1,"kind":"orbit raise","from":"2026-12-16T04:23:34.726Z","to":"2026-12-16T18:06:47.691Z","dv":0.38,"dA":0.66,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63552","cat":1,"kind":"orbit raise","from":"2026-12-16T03:45:21.485Z","to":"2026-12-16T19:00:02.816Z","dv":0.38,"dA":0.66,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64236","cat":1,"kind":"orbit raise","from":"2026-12-16T07:21:06.626Z","to":"2026-12-16T21:04:18.971Z","dv":0.38,"dA":0.67,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101161","cat":1,"kind":"orbit raise","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.38,"dA":0.66,"alt":378,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49733","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.37,"dA":0.65,"alt":369,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53403","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.37,"dA":0.65,"alt":373,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53610","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.37,"dA":0.65,"alt":411,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53701","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.37,"dA":0.65,"alt":399,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"56325","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.37,"dA":0.66,"alt":387,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62558","cat":1,"kind":"orbit raise","from":"2026-12-16T01:46:37.593Z","to":"2026-12-16T17:01:18.540Z","dv":0.37,"dA":0.64,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62565","cat":1,"kind":"orbit raise","from":"2026-12-16T02:09:33.649Z","to":"2026-12-16T17:24:14.249Z","dv":0.37,"dA":0.65,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"69871","name":"PELICAN-11","cat":6,"owner":"US","regime":"LEO","kind":"orbit lower","from":"2026-12-15T17:22:46.948Z","to":"2026-12-16T15:43:33.342Z","dv":0.37,"dA":-0.67,"dI":-0.0038,"alt":550,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"48481","cat":1,"kind":"orbit raise","from":"2026-12-16T14:00:03.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.36,"dA":0.64,"alt":433,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49741","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.36,"dA":0.64,"alt":363,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"50815","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.36,"dA":0.64,"alt":378,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51150","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.36,"dA":0.64,"alt":384,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53174","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.36,"dA":0.63,"alt":374,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53491","cat":1,"kind":"orbit raise","from":"2026-12-16T11:28:18.683Z","to":"2026-12-16T22:24:36.218Z","dv":0.36,"dA":0.65,"alt":452,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53658","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.36,"dA":0.62,"alt":278,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57368","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.36,"dA":-0.65,"alt":420,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"61212","cat":1,"kind":"orbit raise","from":"2026-12-16T06:47:10.855Z","to":"2026-12-16T18:59:54.312Z","dv":0.36,"dA":0.63,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"61697","cat":1,"kind":"orbit raise","from":"2026-12-16T09:36:19.586Z","to":"2026-12-16T20:17:29.199Z","dv":0.36,"dA":0.63,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62520","cat":1,"kind":"orbit raise","from":"2026-12-16T12:27:42.584Z","to":"2026-12-16T21:36:31.350Z","dv":0.36,"dA":0.62,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101167","cat":1,"kind":"orbit raise","from":"2026-12-16T06:17:37.749Z","to":"2026-12-16T23:07:57.484Z","dv":0.36,"dA":0.62,"alt":362,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49163","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.35,"dA":-0.63,"alt":470,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53623","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.35,"dA":0.62,"alt":408,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60544","name":"CAPELLA-15 (ACADIA-5)","cat":8,"owner":"US","regime":"LEO","kind":"orbit raise","from":"2026-12-15T19:45:31.129Z","to":"2026-12-16T10:15:42.188Z","dv":0.35,"dA":0.64,"dI":-0.0004,"alt":594,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62879","cat":1,"kind":"orbit raise","from":"2026-12-16T06:26:43.958Z","to":"2026-12-16T21:41:25.076Z","dv":0.35,"dA":0.61,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63110","cat":1,"kind":"orbit raise","from":"2026-12-16T00:07:53.894Z","to":"2026-12-16T22:59:55.836Z","dv":0.35,"dA":0.61,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"47650","cat":1,"kind":"orbit lower","from":"2026-12-16T12:08:32.522Z","to":"2026-12-17T00:00:02.999Z","dv":0.34,"dA":-0.58,"alt":258,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49444","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.34,"dA":0.59,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49743","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.34,"dA":0.6,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52992","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.34,"dA":0.6,"alt":380,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53539","cat":1,"kind":"orbit raise","from":"2026-12-16T15:47:41.341Z","to":"2026-12-17T02:15:01.251Z","dv":0.34,"dA":0.59,"alt":257,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"56818","cat":1,"kind":"orbit lower","from":"2026-12-16T10:48:07.246Z","to":"2026-12-16T21:47:10.150Z","dv":0.34,"dA":-0.61,"alt":474,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57732","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.34,"dA":0.59,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"61204","cat":1,"kind":"orbit lower","from":"2026-12-16T00:00:02.999Z","to":"2026-12-16T21:29:42.999Z","dv":0.34,"dA":-0.6,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62218","cat":1,"kind":"orbit raise","from":"2026-12-16T11:17:56.648Z","to":"2026-12-16T21:59:44.219Z","dv":0.34,"dA":0.59,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64261","cat":1,"kind":"orbit raise","from":"2026-12-15T22:26:10.760Z","to":"2026-12-16T23:26:54.625Z","dv":0.34,"dA":0.61,"alt":463,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64327","cat":1,"kind":"orbit raise","from":"2026-12-15T12:44:23.336Z","to":"2026-12-16T19:13:46.094Z","dv":0.34,"dA":0.59,"alt":353,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"48151","cat":1,"kind":"orbit lower","from":"2026-12-16T14:00:03.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.33,"dA":-0.59,"alt":440,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"56301","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.33,"dA":0.59,"alt":418,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"59638","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.33,"dA":0.57,"alt":384,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62009","cat":1,"kind":"orbit raise","from":"2026-12-15T14:00:35.345Z","to":"2026-12-17T00:00:02.000Z","dv":0.33,"dA":0.58,"alt":322,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62592","cat":1,"kind":"orbit raise","from":"2026-12-16T02:05:14.161Z","to":"2026-12-16T17:19:54.834Z","dv":0.33,"dA":0.58,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62881","cat":1,"kind":"orbit raise","from":"2026-12-16T04:24:42.111Z","to":"2026-12-16T16:36:26.395Z","dv":0.33,"dA":0.57,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101174","cat":1,"kind":"orbit raise","from":"2026-12-16T06:11:15.172Z","to":"2026-12-16T23:01:34.459Z","dv":0.33,"dA":0.59,"alt":362,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101619","cat":2,"kind":"orbit lower","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.33,"dA":-0.6,"alt":593,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49740","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.32,"dA":0.56,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51120","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.32,"dA":0.56,"alt":372,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51969","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.32,"dA":0.57,"alt":353,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"55429","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.32,"dA":0.56,"alt":409,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"61211","cat":1,"kind":"orbit raise","from":"2026-12-16T02:20:45.800Z","to":"2026-12-16T22:11:27.750Z","dv":0.32,"dA":0.57,"alt":356,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"61687","cat":1,"kind":"orbit raise","from":"2026-12-16T06:16:41.822Z","to":"2026-12-16T12:23:04.400Z","dv":0.32,"dA":0.57,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62015","cat":1,"kind":"orbit raise","from":"2026-12-16T11:03:23.067Z","to":"2026-12-16T14:06:45.228Z","dv":0.32,"dA":0.55,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62512","cat":1,"kind":"orbit raise","from":"2026-12-16T12:05:02.512Z","to":"2026-12-16T21:13:50.843Z","dv":0.32,"dA":0.55,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62588","cat":1,"kind":"orbit raise","from":"2026-12-16T01:19:22.178Z","to":"2026-12-16T16:34:02.789Z","dv":0.32,"dA":0.56,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64076","cat":1,"kind":"orbit raise","from":"2026-12-16T00:40:00.044Z","to":"2026-12-16T14:23:13.006Z","dv":0.32,"dA":0.55,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101252","cat":1,"kind":"orbit raise","from":"2026-12-16T03:33:54.808Z","to":"2026-12-16T12:45:01.899Z","dv":0.32,"dA":0.56,"alt":362,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101618","cat":2,"kind":"orbit raise","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.32,"dA":0.58,"alt":596,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"44714","cat":1,"kind":"orbit raise","from":"2026-12-16T03:30:32.738Z","to":"2026-12-16T23:19:29.745Z","dv":0.31,"dA":0.53,"alt":349,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49148","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.31,"dA":-0.56,"alt":473,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52876","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.31,"dA":0.54,"alt":386,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53806","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.31,"dA":-0.55,"alt":463,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57812","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.31,"dA":0.55,"alt":388,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57965","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.31,"dA":0.54,"alt":378,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"59350","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.31,"dA":-0.53,"alt":308,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62059","cat":1,"kind":"orbit raise","from":"2026-12-16T09:00:01.886Z","to":"2026-12-16T15:06:46.391Z","dv":0.31,"dA":0.55,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100709","cat":4,"kind":"orbit lower","from":"2026-12-16T02:40:49.726Z","to":"2026-12-16T07:37:21.452Z","dv":0.31,"dA":-0.58,"alt":697,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101478","cat":3,"kind":"orbit lower","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T11:56:11.643Z","dv":0.31,"dA":-0.55,"alt":454,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51104","cat":1,"kind":"orbit raise","from":"2026-12-15T15:05:31.663Z","to":"2026-12-16T20:38:55.408Z","dv":0.3,"dA":0.53,"alt":441,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53058","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.3,"dA":0.53,"alt":399,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53919","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.3,"dA":0.54,"alt":426,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60994","cat":1,"kind":"orbit raise","from":"2026-12-16T10:29:14.202Z","to":"2026-12-16T22:41:58.644Z","dv":0.3,"dA":0.53,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"61001","cat":1,"kind":"orbit raise","from":"2026-12-16T08:07:32.739Z","to":"2026-12-16T23:23:28.084Z","dv":0.3,"dA":0.53,"alt":355,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101179","cat":1,"kind":"orbit raise","from":"2026-12-16T06:14:34.258Z","to":"2026-12-16T23:04:54.024Z","dv":0.3,"dA":0.52,"alt":362,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101243","cat":1,"kind":"orbit raise","from":"2026-12-16T03:24:58.859Z","to":"2026-12-16T14:07:55.694Z","dv":0.3,"dA":0.53,"alt":362,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"45399","cat":1,"kind":"orbit raise","from":"2026-12-15T15:51:00.647Z","to":"2026-12-17T00:00:02.999Z","dv":0.29,"dA":0.5,"alt":247,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49167","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.29,"dA":0.51,"alt":366,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"50809","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.29,"dA":0.51,"alt":373,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"51131","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.29,"dA":0.51,"alt":405,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52987","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.29,"dA":-0.51,"alt":440,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53017","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.29,"dA":0.52,"alt":426,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"55278","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.29,"dA":-0.53,"alt":466,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63266","cat":1,"kind":"orbit raise","from":"2026-12-16T00:52:08.573Z","to":"2026-12-16T16:06:48.532Z","dv":0.29,"dA":0.51,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64374","cat":1,"kind":"orbit raise","from":"2026-12-15T22:10:46.649Z","to":"2026-12-16T14:56:55.601Z","dv":0.29,"dA":0.51,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64379","cat":1,"kind":"orbit raise","from":"2026-12-15T23:04:16.689Z","to":"2026-12-16T14:18:57.600Z","dv":0.29,"dA":0.52,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101633","cat":2,"kind":"orbit lower","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.29,"dA":-0.54,"alt":593,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"52660","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.28,"dA":0.5,"alt":406,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53392","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.28,"dA":0.49,"alt":369,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53415","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.28,"dA":0.49,"alt":396,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53590","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.28,"dA":-0.48,"alt":296,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53929","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.28,"dA":0.49,"alt":403,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"55925","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.28,"dA":-0.5,"alt":451,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"59544","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.000Z","dv":0.28,"dA":0.49,"alt":323,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"60728","cat":1,"kind":"orbit lower","from":"2026-12-15T18:27:13.239Z","to":"2026-12-16T18:54:06.547Z","dv":0.28,"dA":-0.5,"alt":359,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"61200","cat":1,"kind":"orbit raise","from":"2026-12-16T03:44:26.764Z","to":"2026-12-16T22:04:39.402Z","dv":0.28,"dA":0.49,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"61518","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.28,"dA":-0.5,"alt":463,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62272","cat":1,"kind":"orbit raise","from":"2026-12-16T11:40:22.950Z","to":"2026-12-16T13:11:51.187Z","dv":0.28,"dA":0.5,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62463","cat":1,"kind":"orbit raise","from":"2026-12-16T07:18:02.486Z","to":"2026-12-16T22:32:43.684Z","dv":0.28,"dA":0.49,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62513","cat":1,"kind":"orbit raise","from":"2026-12-16T12:07:42.707Z","to":"2026-12-16T21:16:31.443Z","dv":0.28,"dA":0.49,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64235","cat":1,"kind":"orbit raise","from":"2026-12-16T07:36:23.336Z","to":"2026-12-16T22:51:04.268Z","dv":0.28,"dA":0.48,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"49179","cat":1,"kind":"orbit lower","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.27,"dA":-0.49,"alt":409,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"50171","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-17T00:00:02.999Z","dv":0.27,"dA":0.47,"alt":385,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"56814","cat":1,"kind":"orbit lower","from":"2026-12-16T08:23:42.976Z","to":"2026-12-16T22:30:21.685Z","dv":0.27,"dA":-0.48,"alt":473,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"57752","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.27,"dA":0.48,"alt":386,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62414","cat":1,"kind":"orbit raise","from":"2026-12-16T03:42:10.704Z","to":"2026-12-16T18:56:51.948Z","dv":0.27,"dA":0.48,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"62554","cat":1,"kind":"orbit raise","from":"2026-12-16T04:34:16.754Z","to":"2026-12-16T18:17:29.497Z","dv":0.27,"dA":0.48,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63005","cat":1,"kind":"orbit raise","from":"2026-12-16T05:29:55.749Z","to":"2026-12-16T20:44:37.088Z","dv":0.27,"dA":0.48,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63111","cat":1,"kind":"orbit raise","from":"2026-12-16T00:41:08.762Z","to":"2026-12-16T23:33:10.835Z","dv":0.27,"dA":0.47,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64149","cat":1,"kind":"orbit raise","from":"2026-12-16T03:21:44.552Z","to":"2026-12-16T22:09:23.319Z","dv":0.27,"dA":0.49,"alt":463,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"66120","cat":1,"kind":"orbit raise","from":"2026-12-15T19:08:36.347Z","to":"2026-12-16T23:16:56.651Z","dv":0.27,"dA":0.49,"alt":463,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"67674","name":"COSMOS 2600","cat":8,"owner":"CIS","regime":"LEO","kind":"orbit raise","from":"2026-12-13T23:06:11.512Z","to":"2026-12-16T19:22:59.649Z","dv":0.27,"dA":0.47,"dI":-0.0001,"alt":319,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"100880","cat":1,"kind":"orbit raise","from":"2026-12-15T15:29:38.547Z","to":"2026-12-16T11:16:09.063Z","dv":0.27,"dA":0.46,"alt":349,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101159","cat":1,"kind":"orbit raise","from":"2026-12-16T05:59:46.154Z","to":"2026-12-16T22:50:05.862Z","dv":0.27,"dA":0.48,"alt":362,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101673","cat":4,"kind":"orbit lower","from":"2026-12-15T20:40:27.818Z","to":"2026-12-16T22:30:36.853Z","dv":0.27,"dA":-0.53,"alt":921,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53558","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.26,"dA":0.46,"alt":395,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"53682","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.26,"dA":0.46,"alt":362,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"54785","cat":1,"kind":"orbit raise","from":"2026-12-16T12:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.26,"dA":0.45,"alt":406,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"61244","cat":1,"kind":"orbit raise","from":"2026-12-16T08:12:23.761Z","to":"2026-12-16T14:19:08.311Z","dv":0.26,"dA":0.46,"alt":360,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64069","cat":1,"kind":"orbit raise","from":"2026-12-15T23:01:09.217Z","to":"2026-12-16T14:15:49.610Z","dv":0.26,"dA":0.46,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"64370","cat":1,"kind":"orbit raise","from":"2026-12-15T23:11:55.767Z","to":"2026-12-16T14:26:36.288Z","dv":0.26,"dA":0.46,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101158","cat":1,"kind":"orbit raise","from":"2026-12-16T07:20:23.528Z","to":"2026-12-16T22:38:52.795Z","dv":0.26,"dA":0.46,"alt":362,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101175","cat":1,"kind":"orbit raise","from":"2026-12-16T06:05:22.742Z","to":"2026-12-16T22:55:42.912Z","dv":0.26,"dA":0.45,"alt":362,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101628","cat":2,"kind":"orbit lower","from":"2026-12-16T06:00:02.000Z","to":"2026-12-16T22:00:01.999Z","dv":0.26,"dA":-0.49,"alt":595,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63009","cat":1,"kind":"orbit raise","from":"2026-12-16T07:47:15.594Z","to":"2026-12-16T21:30:28.558Z","dv":0.25,"dA":0.44,"alt":354,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"63516","cat":1,"kind":"orbit raise","from":"2026-12-16T03:33:21.558Z","to":"2026-12-16T20:45:58.171Z","dv":0.25,"dA":0.45,"alt":466,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"65267","name":"COSMOS 2591","cat":8,"owner":"CIS","regime":"LEO","kind":"orbit raise","from":"2026-12-15T13:56:34.188Z","to":"2026-12-16T15:31:05.911Z","dv":0.25,"dA":0.43,"dI":-0.0001,"alt":281,"mega":false,"routine":false}
+{"detected":"2026-12-17T05:51:13.248Z","id":"68241","cat":1,"kind":"orbit raise","from":"2026-12-15T14:21:38.690Z","to":"2026-12-16T20:03:45.064Z","dv":0.25,"dA":0.45,"alt":463,"mega":true}
+{"detected":"2026-12-17T05:51:13.248Z","id":"101180","cat":1,"kind":"orbit raise","from":"2026-12-16T06:34:43.518Z","to":"2026-12-16T23:25:02.011Z","dv":0.25,"dA":0.44,"alt":362,"mega":true}
