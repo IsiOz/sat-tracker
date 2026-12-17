@@ -3,3 +3,4 @@
 {"firstSeen":"2026-12-15T11:27:06.671Z","a":"36516","b":"44333","nameA":"SES-1","nameB":"AT&T T-16","ownerA":"SES","ownerB":"US","catA":7,"catB":7,"minKm":62.4,"tMin":"2026-12-16T01:17:06.671Z","hours":7.8,"regime":"GEO","alt":35783}
 {"firstSeen":"2026-12-16T05:56:49.612Z","a":"42907","b":"43632","nameA":"COSMOS 2520","nameB":"AZERSPACE 2 (IS-38)","ownerA":"CIS","ownerB":"AZER","catA":7,"catB":7,"minKm":68.3,"tMin":"2026-12-16T23:16:49.612Z","hours":10.8,"regime":"GEO","alt":35782}
 {"firstSeen":"2026-12-17T05:51:13.248Z","a":"36581","b":"44625","nameA":"ASTRA 3B","nameB":"MEV-1","ownerA":"SES","ownerB":"US","catA":7,"catB":7,"minKm":35.3,"tMin":"2026-12-17T14:31:13.248Z","hours":24.2,"regime":"GEO","alt":35785}
+{"firstSeen":"2026-12-17T23:38:39.286Z","a":"57175","b":"65540","nameA":"CUBEBEL 2 (EU11S)","nameB":"STARLINK-35052","ownerA":"BELA","ownerB":"US","catA":8,"catB":1,"minKm":5.3,"tMin":"2026-12-18T20:08:39.286Z","hours":6.5,"regime":"LEO","alt":474}
