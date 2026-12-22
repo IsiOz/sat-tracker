@@ -3,21 +3,21 @@
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "USA 283",
   "nameB": "APSTAR-6D",
-  "lastSeen": "2026-12-22T15:52:35.924Z",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
   "minKm": 6.5
  },
  "42814-44034": {
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "HELLAS-SAT 3",
   "nameB": "HELLAS-SAT 4 & SGS-1",
-  "lastSeen": "2026-12-22T15:52:35.924Z",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
   "minKm": 26
  },
  "54742-56370": {
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "GALAXY 36 (G-36)",
   "nameB": "VIASAT-3 F1",
-  "lastSeen": "2026-12-22T15:52:35.924Z",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
   "minKm": 4.6
  },
  "39360-49115": {
@@ -31,14 +31,14 @@
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "JCSAT-3A",
   "nameB": "COSMOS 2526",
-  "lastSeen": "2026-12-22T15:52:35.924Z",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
   "minKm": 13.3
  },
  "40733-42740": {
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "STAR ONE C4",
   "nameB": "VIASAT-2",
-  "lastSeen": "2026-12-22T15:52:35.924Z",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
   "minKm": 44.4
  },
  "39035-40425": {
@@ -52,14 +52,14 @@
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "VIASAT-2",
   "nameB": "STAR ONE D2",
-  "lastSeen": "2026-12-22T15:52:35.924Z",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
   "minKm": 47.9
  },
  "38342-54244": {
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "NIMIQ 6",
   "nameB": "GALAXY 32 (G-32)",
-  "lastSeen": "2026-12-22T15:52:35.924Z",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
   "minKm": 44.1
  },
  "37826-61503": {
@@ -73,42 +73,42 @@
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "USA 283",
   "nameB": "APSTAR-6C",
-  "lastSeen": "2026-12-22T15:52:35.924Z",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
   "minKm": 4.2
  },
  "43339-55239": {
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "USA 283",
   "nameB": "APSTAR-6E",
-  "lastSeen": "2026-12-22T15:52:35.924Z",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
   "minKm": 3.5
  },
  "38342-56174": {
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "NIMIQ 6",
   "nameB": "INTELSAT 40E (IS-40E)",
-  "lastSeen": "2026-12-22T15:52:35.924Z",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
   "minKm": 35.4
  },
  "35362-37265": {
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "MEASAT-3A",
   "nameB": "KOREASAT 6",
-  "lastSeen": "2026-12-22T15:52:35.924Z",
-  "minKm": 67.7
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 66.7
  },
  "54259-55841": {
   "firstSeen": "2026-12-14T17:18:24.874Z",
   "nameA": "EUTELSAT 10B",
   "nameB": "LUCH-5X (OLYMP-K 2)",
-  "lastSeen": "2026-12-22T15:52:35.924Z",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
   "minKm": 1.6
  },
  "32767-35755": {
   "firstSeen": "2026-12-14T17:18:24.874Z",
   "nameA": "VINASAT-1",
   "nameB": "JCSAT-12 (JCSAT-RA)",
-  "lastSeen": "2026-12-22T15:52:35.924Z",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
   "minKm": 58
  },
  "36516-44333": {
@@ -166,5 +166,201 @@
   "nameB": "INTELSAT 36 (IS-36)",
   "lastSeen": "2026-12-21T15:17:35.446Z",
   "minKm": 45.5
+ },
+ "25544-68837": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (ZARYA)",
+  "nameB": "PROGRESS-MS 34",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "25544-100057": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (ZARYA)",
+  "nameB": "SOYUZ-MS 29",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "25544-100712": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (ZARYA)",
+  "nameB": "PROGRESS-MS 35",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "25544-100882": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (ZARYA)",
+  "nameB": "CREW DRAGON 13",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "25544-101457": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (ZARYA)",
+  "nameB": "PROGRESS-MS 36",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "25544-101527": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (ZARYA)",
+  "nameB": "CYGNUS NG-25",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "25575-68837": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (UNITY)",
+  "nameB": "PROGRESS-MS 34",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "25575-100057": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (UNITY)",
+  "nameB": "SOYUZ-MS 29",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "25575-100712": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (UNITY)",
+  "nameB": "PROGRESS-MS 35",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "25575-100882": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (UNITY)",
+  "nameB": "CREW DRAGON 13",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "25575-101457": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (UNITY)",
+  "nameB": "PROGRESS-MS 36",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "25575-101527": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (UNITY)",
+  "nameB": "CYGNUS NG-25",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "26400-68837": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (ZVEZDA)",
+  "nameB": "PROGRESS-MS 34",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "26400-100057": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (ZVEZDA)",
+  "nameB": "SOYUZ-MS 29",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "26400-100712": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (ZVEZDA)",
+  "nameB": "PROGRESS-MS 35",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "26400-100882": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (ZVEZDA)",
+  "nameB": "CREW DRAGON 13",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "26400-101457": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (ZVEZDA)",
+  "nameB": "PROGRESS-MS 36",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "26400-101527": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (ZVEZDA)",
+  "nameB": "CYGNUS NG-25",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "26700-68837": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (DESTINY)",
+  "nameB": "PROGRESS-MS 34",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "26700-100057": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (DESTINY)",
+  "nameB": "SOYUZ-MS 29",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "26700-100712": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (DESTINY)",
+  "nameB": "PROGRESS-MS 35",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "26700-100882": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (DESTINY)",
+  "nameB": "CREW DRAGON 13",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "26700-101457": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (DESTINY)",
+  "nameB": "PROGRESS-MS 36",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "26700-101527": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (DESTINY)",
+  "nameB": "CYGNUS NG-25",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "36086-49044": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "POISK",
+  "nameB": "ISS (NAUKA)",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "49044-100882": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (NAUKA)",
+  "nameB": "CREW DRAGON 13",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "49044-101527": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "ISS (NAUKA)",
+  "nameB": "CYGNUS NG-25",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 2.6
+ },
+ "42907-62483": {
+  "firstSeen": "2026-12-22T17:56:32.223Z",
+  "nameA": "COSMOS 2520",
+  "nameB": "THURAYA-4",
+  "lastSeen": "2026-12-22T17:56:32.223Z",
+  "minKm": 38.4
  }
 }
