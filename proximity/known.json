@@ -3,21 +3,21 @@
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "USA 283",
   "nameB": "APSTAR-6D",
-  "lastSeen": "2026-12-26T13:00:39.160Z",
+  "lastSeen": "2026-12-26T18:51:35.643Z",
   "minKm": 6.5
  },
  "42814-44034": {
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "HELLAS-SAT 3",
   "nameB": "HELLAS-SAT 4 & SGS-1",
-  "lastSeen": "2026-12-26T13:00:39.160Z",
+  "lastSeen": "2026-12-26T18:51:35.643Z",
   "minKm": 26
  },
  "54742-56370": {
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "GALAXY 36 (G-36)",
   "nameB": "VIASAT-3 F1",
-  "lastSeen": "2026-12-26T13:00:39.160Z",
+  "lastSeen": "2026-12-26T18:51:35.643Z",
   "minKm": 4.6
  },
  "39360-49115": {
@@ -31,7 +31,7 @@
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "JCSAT-3A",
   "nameB": "COSMOS 2526",
-  "lastSeen": "2026-12-26T13:00:39.160Z",
+  "lastSeen": "2026-12-26T18:51:35.643Z",
   "minKm": 13.3
  },
  "40733-42740": {
@@ -45,7 +45,7 @@
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "MEXSAT 3",
   "nameB": "EUTELSAT 115 WEST B",
-  "lastSeen": "2026-12-26T13:00:39.160Z",
+  "lastSeen": "2026-12-26T18:51:35.643Z",
   "minKm": 44.8
  },
  "42740-49055": {
@@ -59,49 +59,49 @@
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "NIMIQ 6",
   "nameB": "GALAXY 32 (G-32)",
-  "lastSeen": "2026-12-26T13:00:39.160Z",
+  "lastSeen": "2026-12-26T18:51:35.643Z",
   "minKm": 23.6
  },
  "37826-61503": {
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "QUETZSAT 1",
   "nameB": "HULIANWAN GAOGUI-03 (H*)",
-  "lastSeen": "2026-12-26T13:00:39.160Z",
+  "lastSeen": "2026-12-26T18:51:35.643Z",
   "minKm": 42.6
  },
  "43339-43450": {
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "USA 283",
   "nameB": "APSTAR-6C",
-  "lastSeen": "2026-12-26T13:00:39.160Z",
+  "lastSeen": "2026-12-26T18:51:35.643Z",
   "minKm": 4.2
  },
  "43339-55239": {
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "USA 283",
   "nameB": "APSTAR-6E",
-  "lastSeen": "2026-12-26T13:00:39.160Z",
+  "lastSeen": "2026-12-26T18:51:35.643Z",
   "minKm": 3.5
  },
  "38342-56174": {
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "NIMIQ 6",
   "nameB": "INTELSAT 40E (IS-40E)",
-  "lastSeen": "2026-12-26T13:00:39.160Z",
+  "lastSeen": "2026-12-26T18:51:35.643Z",
   "minKm": 35.4
  },
  "35362-37265": {
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "MEASAT-3A",
   "nameB": "KOREASAT 6",
-  "lastSeen": "2026-12-26T13:00:39.160Z",
-  "minKm": 57.9
+  "lastSeen": "2026-12-26T18:51:35.643Z",
+  "minKm": 57.5
  },
  "54259-55841": {
   "firstSeen": "2026-12-14T17:18:24.874Z",
   "nameA": "EUTELSAT 10B",
   "nameB": "LUCH-5X (OLYMP-K 2)",
-  "lastSeen": "2026-12-26T13:00:39.160Z",
+  "lastSeen": "2026-12-26T18:51:35.643Z",
   "minKm": 1.6
  },
  "32767-35755": {
@@ -171,43 +171,43 @@
   "firstSeen": "2026-12-22T17:56:32.223Z",
   "nameA": "ISS (ZARYA)",
   "nameB": "PROGRESS-MS 34",
-  "lastSeen": "2026-12-26T05:51:57.255Z",
-  "minKm": 1.5
+  "lastSeen": "2026-12-26T18:51:35.643Z",
+  "minKm": 0.5
  },
  "25544-100057": {
   "firstSeen": "2026-12-22T17:56:32.223Z",
   "nameA": "ISS (ZARYA)",
   "nameB": "SOYUZ-MS 29",
-  "lastSeen": "2026-12-26T05:51:57.255Z",
-  "minKm": 1.5
+  "lastSeen": "2026-12-26T18:51:35.643Z",
+  "minKm": 0.5
  },
  "25544-100712": {
   "firstSeen": "2026-12-22T17:56:32.223Z",
   "nameA": "ISS (ZARYA)",
   "nameB": "PROGRESS-MS 35",
-  "lastSeen": "2026-12-26T05:51:57.255Z",
-  "minKm": 1.5
+  "lastSeen": "2026-12-26T18:51:35.643Z",
+  "minKm": 0.5
  },
  "25544-100882": {
   "firstSeen": "2026-12-22T17:56:32.223Z",
   "nameA": "ISS (ZARYA)",
   "nameB": "CREW DRAGON 13",
-  "lastSeen": "2026-12-26T05:51:57.255Z",
-  "minKm": 1.5
+  "lastSeen": "2026-12-26T18:51:35.643Z",
+  "minKm": 1.2
  },
  "25544-101457": {
   "firstSeen": "2026-12-22T17:56:32.223Z",
   "nameA": "ISS (ZARYA)",
   "nameB": "PROGRESS-MS 36",
-  "lastSeen": "2026-12-26T05:51:57.255Z",
-  "minKm": 1.5
+  "lastSeen": "2026-12-26T18:51:35.643Z",
+  "minKm": 0.5
  },
  "25544-101527": {
   "firstSeen": "2026-12-22T17:56:32.223Z",
   "nameA": "ISS (ZARYA)",
   "nameB": "CYGNUS NG-25",
-  "lastSeen": "2026-12-26T05:51:57.255Z",
-  "minKm": 1.5
+  "lastSeen": "2026-12-26T18:51:35.643Z",
+  "minKm": 0.5
  },
  "25575-68837": {
   "firstSeen": "2026-12-22T17:56:32.223Z",
@@ -234,8 +234,8 @@
   "firstSeen": "2026-12-22T17:56:32.223Z",
   "nameA": "ISS (UNITY)",
   "nameB": "CREW DRAGON 13",
-  "lastSeen": "2026-12-26T05:51:57.255Z",
-  "minKm": 1.5
+  "lastSeen": "2026-12-26T18:51:35.643Z",
+  "minKm": 1.1
  },
  "25575-101457": {
   "firstSeen": "2026-12-22T17:56:32.223Z",
@@ -276,8 +276,8 @@
   "firstSeen": "2026-12-22T17:56:32.223Z",
   "nameA": "ISS (ZVEZDA)",
   "nameB": "CREW DRAGON 13",
-  "lastSeen": "2026-12-26T05:51:57.255Z",
-  "minKm": 1.5
+  "lastSeen": "2026-12-26T18:51:35.643Z",
+  "minKm": 1.1
  },
  "26400-101457": {
   "firstSeen": "2026-12-22T17:56:32.223Z",
@@ -318,8 +318,8 @@
   "firstSeen": "2026-12-22T17:56:32.223Z",
   "nameA": "ISS (DESTINY)",
   "nameB": "CREW DRAGON 13",
-  "lastSeen": "2026-12-26T05:51:57.255Z",
-  "minKm": 1.5
+  "lastSeen": "2026-12-26T18:51:35.643Z",
+  "minKm": 0.7
  },
  "26700-101457": {
   "firstSeen": "2026-12-22T17:56:32.223Z",
@@ -346,8 +346,8 @@
   "firstSeen": "2026-12-22T17:56:32.223Z",
   "nameA": "ISS (NAUKA)",
   "nameB": "CREW DRAGON 13",
-  "lastSeen": "2026-12-26T05:51:57.255Z",
-  "minKm": 1.5
+  "lastSeen": "2026-12-26T18:51:35.643Z",
+  "minKm": 1.1
  },
  "49044-101527": {
   "firstSeen": "2026-12-22T17:56:32.223Z",
@@ -374,7 +374,49 @@
   "firstSeen": "2026-12-26T13:00:39.160Z",
   "nameA": "GYEONGGISAT-1",
   "nameB": "2025-313Z",
-  "lastSeen": "2026-12-26T13:00:39.160Z",
+  "lastSeen": "2026-12-26T18:51:35.643Z",
   "minKm": 6.6
+ },
+ "36086-100882": {
+  "firstSeen": "2026-12-26T18:51:35.643Z",
+  "nameA": "POISK",
+  "nameB": "CREW DRAGON 13",
+  "lastSeen": "2026-12-26T18:51:35.643Z",
+  "minKm": 0.7
+ },
+ "68837-100882": {
+  "firstSeen": "2026-12-26T18:51:35.643Z",
+  "nameA": "PROGRESS-MS 34",
+  "nameB": "CREW DRAGON 13",
+  "lastSeen": "2026-12-26T18:51:35.643Z",
+  "minKm": 0.7
+ },
+ "100057-100882": {
+  "firstSeen": "2026-12-26T18:51:35.643Z",
+  "nameA": "SOYUZ-MS 29",
+  "nameB": "CREW DRAGON 13",
+  "lastSeen": "2026-12-26T18:51:35.643Z",
+  "minKm": 0.7
+ },
+ "100712-100882": {
+  "firstSeen": "2026-12-26T18:51:35.643Z",
+  "nameA": "PROGRESS-MS 35",
+  "nameB": "CREW DRAGON 13",
+  "lastSeen": "2026-12-26T18:51:35.643Z",
+  "minKm": 0.7
+ },
+ "100882-101457": {
+  "firstSeen": "2026-12-26T18:51:35.643Z",
+  "nameA": "CREW DRAGON 13",
+  "nameB": "PROGRESS-MS 36",
+  "lastSeen": "2026-12-26T18:51:35.643Z",
+  "minKm": 0.7
+ },
+ "44836-66771": {
+  "firstSeen": "2026-12-26T18:51:35.643Z",
+  "nameA": "JILIN-1 GAOFEN 2B",
+  "nameB": "GYEONGGISAT-1",
+  "lastSeen": "2026-12-26T18:51:35.643Z",
+  "minKm": 1.2
  }
 }
