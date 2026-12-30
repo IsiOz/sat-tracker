@@ -3,21 +3,21 @@
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "USA 283",
   "nameB": "APSTAR-6D",
-  "lastSeen": "2026-12-30T02:41:45.427Z",
+  "lastSeen": "2026-12-30T11:52:50.833Z",
   "minKm": 6.5
  },
  "42814-44034": {
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "HELLAS-SAT 3",
   "nameB": "HELLAS-SAT 4 & SGS-1",
-  "lastSeen": "2026-12-30T02:41:45.427Z",
+  "lastSeen": "2026-12-30T11:52:50.833Z",
   "minKm": 26
  },
  "54742-56370": {
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "GALAXY 36 (G-36)",
   "nameB": "VIASAT-3 F1",
-  "lastSeen": "2026-12-30T02:41:45.427Z",
+  "lastSeen": "2026-12-30T11:52:50.833Z",
   "minKm": 4.6
  },
  "39360-49115": {
@@ -31,21 +31,21 @@
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "JCSAT-3A",
   "nameB": "COSMOS 2526",
-  "lastSeen": "2026-12-30T02:41:45.427Z",
+  "lastSeen": "2026-12-30T11:52:50.833Z",
   "minKm": 13.3
  },
  "40733-42740": {
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "STAR ONE C4",
   "nameB": "VIASAT-2",
-  "lastSeen": "2026-12-30T02:41:45.427Z",
-  "minKm": 41.4
+  "lastSeen": "2026-12-30T11:52:50.833Z",
+  "minKm": 36
  },
  "39035-40425": {
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "MEXSAT 3",
   "nameB": "EUTELSAT 115 WEST B",
-  "lastSeen": "2026-12-30T02:41:45.427Z",
+  "lastSeen": "2026-12-30T11:52:50.833Z",
   "minKm": 33.5
  },
  "42740-49055": {
@@ -59,7 +59,7 @@
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "NIMIQ 6",
   "nameB": "GALAXY 32 (G-32)",
-  "lastSeen": "2026-12-30T02:41:45.427Z",
+  "lastSeen": "2026-12-30T11:52:50.833Z",
   "minKm": 23.6
  },
  "37826-61503": {
@@ -73,21 +73,21 @@
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "USA 283",
   "nameB": "APSTAR-6C",
-  "lastSeen": "2026-12-30T02:41:45.427Z",
+  "lastSeen": "2026-12-30T11:52:50.833Z",
   "minKm": 4.2
  },
  "43339-55239": {
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "USA 283",
   "nameB": "APSTAR-6E",
-  "lastSeen": "2026-12-30T02:41:45.427Z",
+  "lastSeen": "2026-12-30T11:52:50.833Z",
   "minKm": 3.5
  },
  "38342-56174": {
   "firstSeen": "2026-11-27T22:54:07.010Z",
   "nameA": "NIMIQ 6",
   "nameB": "INTELSAT 40E (IS-40E)",
-  "lastSeen": "2026-12-30T02:41:45.427Z",
+  "lastSeen": "2026-12-30T11:52:50.833Z",
   "minKm": 35.4
  },
  "35362-37265": {
@@ -101,7 +101,7 @@
   "firstSeen": "2026-12-14T17:18:24.874Z",
   "nameA": "EUTELSAT 10B",
   "nameB": "LUCH-5X (OLYMP-K 2)",
-  "lastSeen": "2026-12-30T02:41:45.427Z",
+  "lastSeen": "2026-12-30T11:52:50.833Z",
   "minKm": 1.6
  },
  "32767-35755": {
@@ -115,14 +115,14 @@
   "firstSeen": "2026-12-15T11:27:06.671Z",
   "nameA": "SES-1",
   "nameB": "AT&T T-16",
-  "lastSeen": "2026-12-30T02:41:45.427Z",
+  "lastSeen": "2026-12-30T11:52:50.833Z",
   "minKm": 50.4
  },
  "42907-43632": {
   "firstSeen": "2026-12-16T05:56:49.612Z",
   "nameA": "COSMOS 2520",
   "nameB": "AZERSPACE 2 (IS-38)",
-  "lastSeen": "2026-12-30T02:41:45.427Z",
+  "lastSeen": "2026-12-30T11:52:50.833Z",
   "minKm": 31.6
  },
  "36581-44625": {
@@ -439,5 +439,12 @@
   "nameB": "GEO-KOMPSAT-2A",
   "lastSeen": "2026-12-30T02:41:45.427Z",
   "minKm": 67.8
+ },
+ "41747-44071": {
+  "firstSeen": "2026-12-30T11:52:50.833Z",
+  "nameA": "INTELSAT 36 (IS-36)",
+  "nameB": "WGS 10 (USA 291)",
+  "lastSeen": "2026-12-30T11:52:50.833Z",
+  "minKm": 43.9
  }
 }
